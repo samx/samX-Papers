@@ -1,0 +1,17 @@
+{
+  "name": "SamX Papers",
+  "short_name": "SamX Papers",
+  "start_url": "./#papers",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3fd",
+  "theme_color": "#eee7fa",
+  "icons": [
+    {
+      "src": "samx-round-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
