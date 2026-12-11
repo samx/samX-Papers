@@ -1,0 +1,3 @@
+PASS: JavaScript syntax; simulated runtime checks for bulk text/JSON import, metadata, OR flags and placement, marks, equation markup, image add/remove data, local publish, bookmarks, export round-trip, legacy section migration, continuous editor and Home-only timer.
+PASS: Optional instructions at paper, question and part level; text import, repeat instruction lines, editor fields, blank omission, HTML escaping, export/re-import preservation; route-only entrance motion and reduced-motion logic.
+NOT VERIFIED: Real-browser rendering, actual animation appearance, file picker, device layout and MathJax visual output. Chromium navigation failed in this environment; no deployment was performed.

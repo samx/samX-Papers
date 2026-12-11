@@ -1,0 +1,22 @@
+Subject: Example subject
+Course: B.Tech
+Semester: 1
+Year: 2026
+Session: December
+Exam number: 0000
+Code: EXAMPLE
+Duration: 3 hours
+Maximum Marks: 75
+Instructions: Attempt as directed.
+
+Q1.
+(a) Find $x$ if $2x=10$. [2.5]
+(b) Explain a concept. [2.5]
+
+Q2.
+Instructions: Attempt either (a) or (b).
+(a) Derive the following: $E=mc^2$. [15]
+OR
+(b) Evaluate $$\int_0^1 x^2\,dx$$. [15]
+
+Q3. Explain the diagram. [15]
