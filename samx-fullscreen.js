@@ -7,7 +7,7 @@ css.textContent='#sx-full-exit{position:fixed!important;top:max(8px,env(safe-are
 document.head.append(css);
 const b=document.createElement('button');b.id='sx-full-exit';b.type='button';b.textContent='×';b.setAttribute('aria-label','Exit fullscreen');b.title='Exit fullscreen';b.hidden=true;document.body.append(b);
 function immersive(){return !!(document.fullscreenElement||root.hasAttribute('data-sx-reader-full')||root.hasAttribute('data-sx-legacy-paper-full')||document.querySelector('.sx-zen,#dialog.paper-page.focus-mode:not([hidden])'))}
-function refresh(){const on=immersive();b.hidden=!on;if(!on){delete b.dataset.show;clearTimeout(hideTimer)}}
+function refresh(){const on=immersive();if(b.hidden===on)b.hidden=!on;if(!on){delete b.dataset.show;clearTimeout(hideTimer)}}
 function show(){if(!immersive())return;refresh();b.dataset.show='1';clearTimeout(hideTimer);hideTimer=setTimeout(()=>{if(document.activeElement!==b)delete b.dataset.show},2600)}
 function enter(){attempted=true;if(document.fullscreenElement||pending)return;if(typeof root.requestFullscreen!=='function')return;pending=true;try{Promise.resolve(root.requestFullscreen()).catch(()=>{}).finally(()=>{pending=false;refresh()})}catch{pending=false}}
 function exit(){attempted=true;lastTap=null;document.dispatchEvent(new CustomEvent('samx-exit-immersive'));if(document.fullscreenElement)try{document.exitFullscreen()?.catch(()=>{})}catch{}delete b.dataset.show;refresh()}
@@ -21,6 +21,6 @@ function cancel(){down=null;lastTap=null}
 b.addEventListener('click',exit);b.addEventListener('pointerenter',show);b.addEventListener('blur',()=>delete b.dataset.show);
 document.addEventListener('click',auto,true);document.addEventListener('pointermove',move,{passive:true});document.addEventListener('dblclick',dbl);document.addEventListener('pointerdown',start,{passive:true});document.addEventListener('pointerup',end,{passive:true});document.addEventListener('pointercancel',cancel,{passive:true});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&immersive())exit()});
 document.addEventListener('fullscreenchange',()=>{const native=!!document.fullscreenElement;if(wasNative&&!native){attempted=true;document.dispatchEvent(new CustomEvent('samx-exit-immersive'))}wasNative=native;refresh()});
-new MutationObserver(refresh).observe(root,{attributes:true,attributeFilter:['data-sx-reader-full','data-sx-legacy-paper-full']});new MutationObserver(refresh).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
+new MutationObserver(refresh).observe(root,{attributes:true,attributeFilter:['data-sx-reader-full','data-sx-legacy-paper-full']});new MutationObserver(refresh).observe(document.body,{childList:true});const app=document.getElementById('app');if(app)new MutationObserver(refresh).observe(app,{childList:true});const paper=document.getElementById('dialog');if(paper)new MutationObserver(refresh).observe(paper,{attributes:true,attributeFilter:['class','hidden']});
 window.samxFullscreen={enter,exit,auto,move,dbl,start,end,cancel,refresh};refresh();
 })();
