@@ -21,7 +21,7 @@ main{max-width:1450px;padding:0 26px 28px}
 .shortcuts{margin:18px 0 28px;gap:14px}.shortcut{min-height:72px;border-radius:16px;box-shadow:0 5px 14px #544aac15,inset 0 1px 0 #fff8}
 .shortcut:nth-child(1){background:linear-gradient(135deg,#f0e8ff,#dfccff)}.shortcut:nth-child(2){background:linear-gradient(135deg,#e4f5ff,#c7e8ff)}.shortcut:nth-child(3){background:linear-gradient(135deg,#fff0f6,#ffd6e9)}.shortcut:nth-child(4){background:linear-gradient(135deg,#e7fff7,#c6ede4)}
 .shortcut:nth-child(1) .sym{color:#7741f0}.shortcut:nth-child(2) .sym{color:#168cf8}.shortcut:nth-child(3) .sym{color:#e92d82}.shortcut:nth-child(4) .sym{color:#00a36f}
-.subjects{grid-template-columns:repeat(10,minmax(0,1fr));gap:9px}
+.subjects{grid-template-columns:repeat(9,minmax(0,1fr));gap:9px}
 .subject{min-height:108px;border-radius:16px;border:1px solid #fff;box-shadow:0 4px 12px #6675b823,inset 0 1px 0 #fff;background:linear-gradient(150deg,#f7f5ff,#e1e5fa);color:#13183d;transition:transform .23s,box-shadow .23s}
 .subject:nth-child(3n+1){background:linear-gradient(150deg,#f4edff,#dfd7fa)}.subject:nth-child(3n+2){background:linear-gradient(150deg,#eef7ff,#dce7fa)}.subject:nth-child(3n){background:linear-gradient(150deg,#f9f5ff,#e3ebf6)}
 .subject[aria-pressed=true]{color:#fff;background:linear-gradient(135deg,#7860d8,#4948ac);border-color:#9e8aed}
@@ -48,9 +48,9 @@ const asset=p=>encodeURIComponent(p.publicId)+'.png';
 const url=p=>base+(p.publicId==='SamX_Physics_I_Dec_2015_24003'?'v1797054690/':'')+asset(p);
 const thumb=p=>base+'f_auto,q_auto,w_720/'+asset(p);
 const semester=p=>p.subject==='physics-ii'||p.publicId.includes('Sem2')||p.subject==='beee'&&p.year===2024&&p.month==='May'?'2':p.subject==='physics-i'||p.subject==='maths'||p.publicId.includes('Sem1')||p.subject==='beee'||p.subject==='uhv'?'1':'?';
-const short={maths:'Maths-I','physics-i':'Physics-I','physics-ii':'Physics-II',beee:'BEEE',chemistry:'Chemistry',workshop:'Workshop',uhv:'UHV',pps:'PPS',iot:'IoT',english:'English'};
+const short={maths:'Maths-I','physics-i':'Physics-I',beee:'BEEE',chemistry:'Chemistry',workshop:'Workshop',uhv:'UHV',pps:'PPS',iot:'IoT',english:'English','physics-ii':'Physics-II'};
 const icons={maths:'π','physics-i':'⚛','physics-ii':'⚛',beee:'ϟ',chemistry:'⚗',workshop:'⚙',uhv:'♡',pps:'‹/›',iot:'◉',english:'Aa'};
-const colors=['#7654eb','#477df6','#756bd7','#d68e14','#3f99ac','#9b59c4','#27996e','#6252d8','#1a8abf','#5179d7'];
+const colors=['#7654eb','#477df6','#d68e14','#3f99ac','#9b59c4','#27996e','#6252d8','#1a8abf','#5179d7','#756bd7'];
 const $=id=>document.getElementById(id);let subject='',savedOnly=false,saved=new Set(),zoom=1,current=null,fitWidth=0,pinch=null,shelfOpen=false,tapStart=null;
 try{saved=new Set(JSON.parse(localStorage.getItem('samx-image-saved')||'[]'));document.body.classList.toggle('dark',localStorage.getItem('samx-image-theme')==='dark')}catch{}
 function store(k,v){try{localStorage.setItem(k,v)}catch{}}
