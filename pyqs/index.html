@@ -85,7 +85,7 @@ function render(){drawSubjects();$('paperShelf').hidden=!(shelfOpen||savedOnly||
 function reset(){subject='';savedOnly=false;shelfOpen=true;$('sem').value='';$('year').value='';$('search').value='';$('sort').value='desc';render()}
 function openPaperPage(){const d=$('dialog');d.hidden=false;d.open=true;history.pushState({samxPaper:true},'',location.href);document.body.classList.add('sx-paper-open');document.body.style.overflow='hidden'}
 function closePaperPage(fromHistory=false){const d=$('dialog');if(!d.open)return;d.open=false;if(!fromHistory&&history.state?.samxPaper)history.back();d.hidden=true;document.body.classList.remove('sx-paper-open');d.dispatchEvent(new Event('close'))}
-window.addEventListener('keydown',e=>{if(e.key!=='Escape'||!$('dialog').open)return;if(document.fullscreenElement)return;closePaperPage()});
+window.addEventListener('keydown',e=>{if(e.key!=='Escape'||!$('dialog').open)return;if(window.samxFullscreen?.isActive())return;closePaperPage()});
 window.addEventListener('popstate',()=>{if($('dialog').open)closePaperPage(true)});
 function measure(){const img=$('large'),v=$('viewer');if(!img.naturalWidth||!v.clientWidth||!v.clientHeight)return;const focus=$('dialog').classList.contains('focus-mode');const pad=focus?0:innerWidth<=760?10:24;const bottom=!focus&&innerWidth<=760?60:0;const w=Math.max(100,v.clientWidth-pad),h=Math.max(100,v.clientHeight-pad-bottom);fitWidth=focus||innerWidth>760?Math.min(w,h*img.naturalWidth/img.naturalHeight):w;setZoom(zoom)}
 function setZoom(n,x,y){const v=$('viewer'),img=$('large'),vr=v.getBoundingClientRect(),before=img.getBoundingClientRect();const px=x??vr.left+v.clientWidth/2,py=y??vr.top+v.clientHeight/2;const fx=before.width?(px-before.left)/before.width:.5,fy=before.height?(py-before.top)/before.height:.5;zoom=Math.max(.5,Math.min(5,n));$('percent').textContent=Math.round(zoom*100)+'%';if(fitWidth){img.style.width=Math.round(fitWidth*zoom)+'px';const after=img.getBoundingClientRect();if(before.width&&after.width){v.scrollLeft+=after.left+fx*after.width-px;v.scrollTop+=after.top+fy*after.height-py}}}
@@ -103,4 +103,4 @@ document.addEventListener('click',e=>{
  const previous=location.href;history.replaceState(history.state,'',next);
  window.dispatchEvent(new HashChangeEvent('hashchange',{oldURL:previous,newURL:location.href}));
 },false);
-</script><script src="/samx-fullscreen.js?v=3"></script></body></html>
+</script><script src="/samx-fullscreen.js?v=4"></script></body></html>
