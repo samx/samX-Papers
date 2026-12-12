@@ -1,9 +1,9 @@
 /* Companion pages delegate fullscreen to the persistent SamXstudy document. */
 (()=>{'use strict';if(window.parent===window||new URLSearchParams(location.search).get('samxEmbed')!=='1')return;
 const host='https://samxstudy.vercel.app',root=document.documentElement;
-let on=false,reader='',waiting=false;
+let on=false,reader='',waiting=false,lastApplied=null;
 const send=(action,extra={})=>parent.postMessage({samxWorkspace:1,action,...extra},host);
-function apply(){root.toggleAttribute('data-sx-reader-full',on&&reader==='notes');root.toggleAttribute('data-sx-legacy-paper-full',on&&reader==='legacy');document.dispatchEvent(new CustomEvent('samx-fullscreen-mode',{detail:{mode:on?reader:'',previous:''}}));refresh()}
+function apply(){const key=on?reader:'';if(lastApplied===key){refresh();return}lastApplied=key;root.toggleAttribute('data-sx-reader-full',on&&reader==='notes');root.toggleAttribute('data-sx-legacy-paper-full',on&&reader==='legacy');document.dispatchEvent(new CustomEvent('samx-fullscreen-mode',{detail:{mode:on?reader:'',previous:''}}));refresh()}
 function refresh(){for(const x of document.querySelectorAll('[data-sx-full-toggle]')){const v=String(on);if(x.getAttribute('aria-pressed')!==v)x.setAttribute('aria-pressed',v)}}
 function enter(next='site'){if(next==='site'){send('enter');return Promise.resolve(on)}reader=next;waiting=true;if(on)apply();send('enter',{reader:next});return Promise.resolve(on)}
 function leave(which){if(reader!==which)return;reader='';waiting=false;apply()}
