@@ -1,7 +1,7 @@
 /* Shared presentation only. Never writes academic content, progress or drafts. */
 (()=>{'use strict';
  const root=document.documentElement,id=root.dataset.samxApp,app=document.getElementById('app');if(!app||!['study','papers','notes'].includes(id))return;
- const defaults={accentLight:'#6751a2',accentDark:'#c6adff',motion:true,announcement:'',community:'https://chat.whatsapp.com/HIvlEhAZtGO6A4ArlHyUxH',apps:{study:'https://samxstudy.vercel.app/',papers:'https://samx-papers.vercel.app/#papers',notes:'https://samxnotes.vercel.app/#notes'}};
+ const defaults={accentLight:'#6751a2',accentDark:'#c6adff',motion:true,announcement:'',community:'https://whatsapp.com/channel/0029VbA9omnIyPtKEhsYr62m',apps:{study:'https://samxstudy.vercel.app/',papers:'https://samx-papers.vercel.app/pyqs/#papers',notes:'https://samxnotes.vercel.app/#notes'}};
  let config=defaults, last='', scheduled=false;
  const safeUrl=(x,base)=>{try{const u=new URL(x);return u.protocol==='https:'?u.href:base}catch{return base}};
  const route=()=>{if(id==='study'){const cls=[...document.body.classList].find(c=>c.startsWith('r-'));if(cls)return cls.slice(2)}if(id==='papers'&&!app.querySelector('.hero')&&(!location.hash||location.hash==='#home'))return 'profile';return location.hash.slice(1).split('/')[0]||'home'};
