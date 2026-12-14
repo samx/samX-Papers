@@ -1,3 +1,2 @@
-# SamX Papers — subject-first Smart PYQ reader
-
-Production `/pyqs/`: three modes, subject-first paper list, practice submodes, saved papers/questions and expandable question study tools. Paper units open one at a time. Source-only entries do not enter practice or recurrence. 25 reviewed papers, 223 main groups, 20 pending. New math entries are image-based study prompts, with mock disabled for uncertain notation; original scan checking remains needed. PPS and Physics additions use visually inspected original scans. No OCR drafts used. Older schemes are not automatically current-syllabus aligned. Original images remain available as source links. Browser visual testing and external source URL verification remain pending.
+# SamX Papers
+Three study modes: Papers (subject-first), Practice, Saved. Reviewed prompts only. 33 papers, 294 question groups; 12 source-only. Review source and caveats recorded in each paper. Older schemes not verified against current syllabus. Some maths and physics prompts require exact notation or additional values; those mocks disabled. Original source links preserved. No old OCR drafts. Browser E2E not verified.

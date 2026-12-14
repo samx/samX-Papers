@@ -1,1 +1,1 @@
-Static JS syntax, source gating, paper filter and submark tests passed. {"catalog":45,"reviewed":25,"questions":223,"repeatCandidates":34,"topicMatches":77,"pending":20}
+Static syntax, source gating, question marks and recurrence checks passed. {"catalog":45,"reviewed":33,"questions":294,"repeatCandidates":39,"pending":12}

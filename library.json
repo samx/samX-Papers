@@ -3487,19 +3487,224 @@
     },
     {
       "id": "pyq9d0f604db0fd154a69d9a5402",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-II",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2017,
       "session": "May",
-      "sem": "2",
-      "code": "24019",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 2,
+      "code": "PHY-102-F (24019)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_II_May_2017_24019.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1-1",
+                  "no": "a",
+                  "text": "Space lattice, primitive and nonprimitive cell, coordination number.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1-2",
+                  "no": "b",
+                  "text": "Fermi energy and thermionic work function.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1-3",
+                  "no": "c",
+                  "text": "Schottky and Frenkel defects.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1-4",
+                  "no": "d",
+                  "text": "Atomic magnetic moment and value.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q1-5",
+                  "no": "e",
+                  "text": "Wave function, eigenvalue, eigenfunction.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q2-1",
+                  "no": "a",
+                  "text": "Bravais lattices in two and three dimensions.",
+                  "marks": 9
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q2-2",
+                  "no": "b",
+                  "text": "X-ray diffraction and Bragg law.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q2-3",
+                  "no": "c",
+                  "text": "Adjacent plane spacing in body-centred lattice.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q3-1",
+                  "no": "a",
+                  "text": "Group versus phase velocity.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q3-2",
+                  "no": "b",
+                  "text": "Discuss printed claim that group velocity is less than phase velocity in a dispersive medium (not universal); show nonrelativistic free-particle phase velocity is half group velocity.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Features of nanosystems, quantum dots and applications, quantum-size effect.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "Drude–Lorentz free-electron theory and metal conductivity derivation.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q6-1",
+                  "no": "a",
+                  "text": "Origin of bands; metals, semiconductors, insulators.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q6-2",
+                  "no": "b",
+                  "text": "E–k diagram and Brillouin zones.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "Photoconductivity, traps, simple trap model and influencing factors.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q8-1",
+                  "no": "a",
+                  "text": "Paramagnetic materials and Langevin theory.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q8-2",
+                  "no": "b",
+                  "text": "Silicon H=1500 A/m, χ=−0.6×10⁻⁵: determine magnetization.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq9d0f604db0fd154a69d9a5402-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q9-1",
+                  "no": "a",
+                  "text": "Weiss theory and Curie–Weiss law.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyq9d0f604db0fd154a69d9a5402-visual-q9-2",
+                  "no": "b",
+                  "text": "Paramagnetic salt 10²⁹ ions/m³, one Bohr magneton per ion, H=4×10⁶ A/m, T=27°C: find susceptibility and magnetization.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. Q3(b) general dispersive-medium statement needs qualification. Mock disabled.",
+      "mockReady": false
     },
     {
       "id": "pyq99d00ca93a52e4cc2ceab89e3",
@@ -4366,19 +4571,231 @@
     },
     {
       "id": "pyqbe4901c9cdef8b2787d6c31f5",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-II",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2016,
       "session": "May",
-      "sem": "2",
-      "code": "24019",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 2,
+      "code": "PHY-102-F (24019)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_II_May_2016_24019.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1-1",
+                  "no": "a",
+                  "text": "Quarks and gluons.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1-2",
+                  "no": "b",
+                  "text": "Miller indices and significance.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1-3",
+                  "no": "c",
+                  "text": "Effective mass of electron and hole.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1-4",
+                  "no": "d",
+                  "text": "Show group and phase velocities equal in nondispersive medium.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q1-5",
+                  "no": "e",
+                  "text": "n-type semiconductor Fermi level 0.35 eV below conduction band at 300 K; find position at 335 K under appropriate assumptions.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q2-1",
+                  "no": "a",
+                  "text": "Miller indices and adjacent plane spacing in simple cubic lattice.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q2-2",
+                  "no": "b",
+                  "text": "Crystal defects.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q3-1",
+                  "no": "a",
+                  "text": "Time-dependent and time-independent Schrödinger equations.",
+                  "marks": 16
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q3-2",
+                  "no": "b",
+                  "text": "Expectation value.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Nanomaterial applications and nanostructure fabrication approaches (conceptual).",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q5-1",
+                  "no": "a",
+                  "text": "Fermi energy/level; derive Fermi energy.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q5-2",
+                  "no": "b",
+                  "text": "Prove mean electron kinetic energy at 0 K is 60% of Fermi energy.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q6-1",
+                  "no": "a",
+                  "text": "Kronig–Penney model and energy-band formation.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q6-2",
+                  "no": "b",
+                  "text": "Intrinsic semiconductor E_g=0.7 eV: carrier densities at 300 K, given appropriate density-of-states parameters.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "Photovoltaic and solar cells: principles and uses.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q8-1",
+                  "no": "a",
+                  "text": "Compare dia- and paramagnetic substances; paramagnetic susceptibility derivation.",
+                  "marks": 14
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q8-2",
+                  "no": "b",
+                  "text": "Use hysteresis curve to select permanent-magnet materials.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q9-1",
+                  "no": "a",
+                  "text": "Weiss molecular theory and Curie–Weiss law.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqbe4901c9cdef8b2787d6c31f5-visual-q9-2",
+                  "no": "b",
+                  "text": "Paramagnetic salt 10²⁸ ions/m³, one Bohr magneton each, H=10⁶ A/m, T=27°C: find susceptibility and magnetization.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. Some semiconductor numericals require assumptions or additional material constants; mock disabled.",
+      "mockReady": false
     },
     {
       "id": "pyq97eeb196c50648540deb8f64f",
@@ -4665,35 +5082,493 @@
     },
     {
       "id": "pyq8c52d7f4148fa4be124721113",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2015,
       "session": "Dec",
-      "sem": "1",
-      "code": "24003",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-F (24003)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/v1797054690/SamX_Physics_I_Dec_2015_24003.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-1",
+                  "no": "a",
+                  "text": "Why Newton's rings are circular.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-2",
+                  "no": "b",
+                  "text": "Fresnel half-period zones.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-3",
+                  "no": "c",
+                  "text": "Compare half-shade and biquartz polarimeter sensitivity.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-4",
+                  "no": "d",
+                  "text": "Coherence time at bandwidth Δν=3000 Hz.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-5",
+                  "no": "e",
+                  "text": "Temporal coherence.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-6",
+                  "no": "f",
+                  "text": "Acceptance angle for fibre with core index 1.62 and cladding index 1.52.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-7",
+                  "no": "g",
+                  "text": "Multimode step-index fibre.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-8",
+                  "no": "h",
+                  "text": "Dielectric relaxation.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-9",
+                  "no": "i",
+                  "text": "Electron relativistic mass 11 times rest mass: find kinetic energy.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q1-10",
+                  "no": "j",
+                  "text": "Examples of high-temperature superconductors.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "Fresnel biprism interference, fringe-width derivation and wavelength measurement.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q3-1",
+                  "no": "a",
+                  "text": "Zone plate and proof of multiple foci.",
+                  "marks": 16
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q3-2",
+                  "no": "b",
+                  "text": "Normal incidence on grating 5000 lines/cm, second-order angle 30°: calculate wavelength.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q4-1",
+                  "no": "a",
+                  "text": "Half-shade polarimeter and main drawback.",
+                  "marks": 14
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q4-2",
+                  "no": "b",
+                  "text": "Quarter- and half-wave plates.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q5-1",
+                  "no": "a",
+                  "text": "Conditions for laser action and semiconductor laser principle.",
+                  "marks": 14
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q5-2",
+                  "no": "b",
+                  "text": "Properties of laser light.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q6-1",
+                  "no": "a",
+                  "text": "Core/cladding refractive indices for NA=0.22 and Δ=0.012.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q6-2",
+                  "no": "b",
+                  "text": "Optical fibre components and types.",
+                  "marks": 15
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q7-1",
+                  "no": "a",
+                  "text": "Electric vectors in dielectrics and relationship.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q7-2",
+                  "no": "b",
+                  "text": "Energy stored in electrostatic field.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "Special relativity postulates, relativistic mass and time dilation.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq8c52d7f4148fa4be124721113-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q9-1",
+                  "no": "a",
+                  "text": "BCS superconductivity theory.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq8c52d7f4148fa4be124721113-visual-q9-2",
+                  "no": "b",
+                  "text": "Meissner effect and type I versus type II superconductors.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. ",
+      "mockReady": true
     },
     {
       "id": "pyqbce51926ca84d6eb86c7aaa13",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-II",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2015,
       "session": "May",
-      "sem": "2",
-      "code": "24019",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 2,
+      "code": "PHY-102-F (24019)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_II_May_2015_24019.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-1",
+                  "no": "a",
+                  "text": "Photoelectric effect.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-2",
+                  "no": "b",
+                  "text": "Factors affecting photoelectron velocity.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-3",
+                  "no": "c",
+                  "text": "Miller indices.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-4",
+                  "no": "d",
+                  "text": "Find indices for intercepts a,2b,−3c/2 in triclinic crystal.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-5",
+                  "no": "e",
+                  "text": "Bosons.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-6",
+                  "no": "f",
+                  "text": "Classical free-electron theory limitations.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-7",
+                  "no": "g",
+                  "text": "Three semiconductors and band gaps.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-8",
+                  "no": "h",
+                  "text": "Solar cell characteristics.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-9",
+                  "no": "i",
+                  "text": "Bohr magneton.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q1-10",
+                  "no": "j",
+                  "text": "Factors affecting diamagnetic susceptibility.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q2-1",
+                  "no": "a",
+                  "text": "Space lattice, unit cell, translation vectors and Miller indices.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q2-2",
+                  "no": "b",
+                  "text": "X-ray diffraction and Laue crystal-structure method.",
+                  "marks": 12
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q3-1",
+                  "no": "a",
+                  "text": "Compton effect and derivation Δλ=(2h/mc)sin²(φ/2).",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q3-2",
+                  "no": "b",
+                  "text": "For wavelength 4000 Å, find photon frequency and energy in eV.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Important nanoparticle features.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "Discuss conclusions from one-dimensional box energy Eₙ=ℏ²(nπ/L)²/(2m).",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q6-1",
+                  "no": "a",
+                  "text": "Electrons in periodic potential; effective mass and E–k curvature, positive/negative/infinite cases.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q6-2",
+                  "no": "b",
+                  "text": "Intrinsic and extrinsic semiconductors.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "Photoconductive-cell principle, working, uses, illumination characteristics and spectral response.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q8-1",
+                  "no": "a",
+                  "text": "Atomic magnetic moment and orbital diamagnetism.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q8-2",
+                  "no": "b",
+                  "text": "Compare diamagnetic, paramagnetic and ferromagnetic materials by susceptibility.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbce51926ca84d6eb86c7aaa13-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "Langevin theory of paramagnetism and limitations.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. Q3(a) marks inferred as 15 from the equal question total and Q3(b)=5.",
+      "mockReady": true
     },
     {
       "id": "pyq0638a78add9768ca641a9590a",
@@ -5257,19 +6132,287 @@
     },
     {
       "id": "pyqc6e1099ef18917f6204e2bbd9",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2014,
       "session": "Dec",
-      "sem": "1",
-      "code": "24003",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-F (24003)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_I_Dec_2014_24003.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-1",
+                  "no": "a",
+                  "text": "Step-index versus graded-index fibre.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-2",
+                  "no": "b",
+                  "text": "Optical pumping.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-3",
+                  "no": "c",
+                  "text": "Grating dispersive power.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-4",
+                  "no": "d",
+                  "text": "Gauss law in dielectrics.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-5",
+                  "no": "e",
+                  "text": "Lorentz transformations of space and time.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-6",
+                  "no": "f",
+                  "text": "Applications of superconductors.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-7",
+                  "no": "g",
+                  "text": "Production of circular polarization.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-8",
+                  "no": "h",
+                  "text": "Einstein coefficients.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-9",
+                  "no": "i",
+                  "text": "NA=0.15, cladding index=1.55, water index=1.33; find acceptance angle in water.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q1-10",
+                  "no": "j",
+                  "text": "Rotation 22° through 15 cm of 20% sugar solution: determine specific rotation.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q2-1",
+                  "no": "a",
+                  "text": "Michelson interferometer setup and working.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q2-2",
+                  "no": "b",
+                  "text": "Single-slit Fraunhofer diffraction; explain approximate maxima intensity ratios 1:1/22:1/61:1/121.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q3-1",
+                  "no": "a",
+                  "text": "Newton's rings formation in reflected light.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q3-2",
+                  "no": "b",
+                  "text": "Plane transmission grating and its spectrum.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q4-1",
+                  "no": "a",
+                  "text": "Nicol prism construction and working.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q4-2",
+                  "no": "b",
+                  "text": "Laurent half-shade polarimeter.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q5-1",
+                  "no": "a",
+                  "text": "Stimulated absorption, spontaneous and stimulated emission.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q5-2",
+                  "no": "b",
+                  "text": "He–Ne laser principle and energy-level diagram.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q6-1",
+                  "no": "a",
+                  "text": "Derive NA for step-index fibre.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q6-2",
+                  "no": "b",
+                  "text": "Electric field energy density in dielectric.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q7-1",
+                  "no": "a",
+                  "text": "Derive Clausius–Mossotti relation.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q7-2",
+                  "no": "b",
+                  "text": "Determine core and cladding refractive indices for NA=0.22, Δ=0.012.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q8-1",
+                  "no": "a",
+                  "text": "Michelson–Morley experiment and significance.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q8-2",
+                  "no": "b",
+                  "text": "Prove mass–energy equivalence.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q9-1",
+                  "no": "a",
+                  "text": "London equations, Meissner effect and flux penetration.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqc6e1099ef18917f6204e2bbd9-visual-q9-2",
+                  "no": "b",
+                  "text": "Type I/II superconductors, Meissner effect, persistent current.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. ",
+      "mockReady": true
     },
     {
       "id": "pyq5bec0a6c1889b0a154001747a",
@@ -5581,19 +6724,209 @@
     },
     {
       "id": "pyq27197e91210fbbb708ac54d84",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-II",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2014,
       "session": "May",
-      "sem": "2",
-      "code": "24019",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 2,
+      "code": "PHY-101-F (24019)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_II_May_2014_24019.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-1",
+                  "no": "a",
+                  "text": "Interplanar spacing ratio d100:d110:d111 in BCC; check printed expression before solving.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-2",
+                  "no": "b",
+                  "text": "Angle between [101] and [111] in cubic lattice.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-3",
+                  "no": "c",
+                  "text": "Miller indices for intercepts (a,b/2,c).",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-4",
+                  "no": "d",
+                  "text": "de Broglie wavelength of electron moving at 10⁷ m/s.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-5",
+                  "no": "e",
+                  "text": "Energy and momentum expectation values.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-6",
+                  "no": "f",
+                  "text": "Relaxation time.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-7",
+                  "no": "g",
+                  "text": "Ehrenfest theorem.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-8",
+                  "no": "h",
+                  "text": "Quantum-size effect.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-9",
+                  "no": "i",
+                  "text": "Hole concept.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q1-10",
+                  "no": "j",
+                  "text": "Bloch wall separation.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "Explain Miller indices and derive d=a/√(h²+k²+l²) in simple cubic lattice.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "Calculate ⟨p⟩ and ⟨p²⟩ for ψ(x)=√(2/L)sin(πx/L), 0<x<L, zero outside.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Thermionic emission condition, Richardson equation and significance.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q5-1",
+                  "no": "a",
+                  "text": "Aluminium resistivity 2.60×10⁻⁸ Ωm; use classical theory to find drift velocity at E=1000 V/m, mobility, relaxation time and mean free path; additional material constants may be needed.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q5-2",
+                  "no": "b",
+                  "text": "Quantum dots and an application.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q6-1",
+                  "no": "a",
+                  "text": "Si doped with boron 10¹⁶ cm⁻³ plus shallow donors; Fermi level 0.36 eV above Eᵢ at 300 K; find donor concentration.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq27197e91210fbbb708ac54d84-visual-q6-2",
+                  "no": "b",
+                  "text": "Photovoltaic-cell principle, uses and characteristic curves.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "Hall effect, coefficient, mobility and angle; experimental coefficient and flux density measurement, applications.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "Ferromagnetic domains, Weiss theory and spontaneous magnetization below Curie temperature.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq27197e91210fbbb708ac54d84-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "Compare dia-, para- and ferromagnetism with examples; derive paramagnetic susceptibility using Langevin theory.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. Paper header prints PHY-101-F despite Physics-II title; first spacing expression is unclear. Mock disabled.",
+      "mockReady": false
     },
     {
       "id": "pyq848dee09591e4d58a3f50b976",
@@ -6263,35 +7596,432 @@
     },
     {
       "id": "pyqfcf2850af08f669c5184c6f2d",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2013,
       "session": "Dec",
-      "sem": "1",
-      "code": "1983",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-E (1983)",
+      "scheme": "E",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_I_Dec_2013_1983.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Part A",
+          "questions": [
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "Superposition and interference; describe Newton rings in reflected light with diagram, proving dark-ring diameter proportional to √n.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "Compare Fresnel and Fraunhofer diffraction and derive approximate single-slit maxima intensity ratios 1:4/(9π²):4/(25π²):4/(49π²).",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "Double refraction, Nicol prism and its use as polarizer/analyser.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Laser action requirements and He–Ne laser principle.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Part B",
+          "questions": [
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "Single-mode and multimode fibres; derive acceptance angle and numerical aperture.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "Derive local field in dielectric and Clausius–Mossotti relation.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7-1",
+                  "no": "a",
+                  "text": "Time dilation.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7-2",
+                  "no": "b",
+                  "text": "Lorentz–FitzGerald contraction.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7-3",
+                  "no": "c",
+                  "text": "Mass–energy equivalence.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7-4",
+                  "no": "d",
+                  "text": "Relativistic mass.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q7-5",
+                  "no": "e",
+                  "text": "Lorentz transformation.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8-1",
+                  "no": "a",
+                  "text": "Meissner effect.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8-2",
+                  "no": "b",
+                  "text": "Critical current and field.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8-3",
+                  "no": "c",
+                  "text": "Type I and II superconductors.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8-4",
+                  "no": "d",
+                  "text": "Cooper pair.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyqfcf2850af08f669c5184c6f2d-visual-q8-5",
+                  "no": "e",
+                  "text": "BCS theory.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "two-parts",
+      "instructions": "Choose five questions, including at least two from each part.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. ",
+      "mockReady": true
     },
     {
       "id": "pyqc76e6509c21ba9b9cc8402147",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2013,
       "session": "Dec",
-      "sem": "1",
-      "code": "24003",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-F (24003)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_I_Dec_2013_24003.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-1",
+                  "no": "a",
+                  "text": "Quarter-wave versus half-wave plate.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-2",
+                  "no": "b",
+                  "text": "Factors affecting central diffraction maximum width.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-3",
+                  "no": "c",
+                  "text": "Spatial and temporal coherence.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-4",
+                  "no": "d",
+                  "text": "Amplitude-division interference.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-5",
+                  "no": "e",
+                  "text": "Explain multiple-signal transmission through optical fibre.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-6",
+                  "no": "f",
+                  "text": "Meissner effect.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-7",
+                  "no": "g",
+                  "text": "Inertial versus non-inertial frames.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-8",
+                  "no": "h",
+                  "text": "Find kinetic energy of an electron whose relativistic mass is 11 times rest mass.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-9",
+                  "no": "i",
+                  "text": "State Clausius–Mossotti equation.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q1-10",
+                  "no": "j",
+                  "text": "Rayleigh resolution limit.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q2-1",
+                  "no": "a",
+                  "text": "Newton's rings in reflected monochromatic light; show bright-ring diameter proportional to square root of odd natural numbers.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q2-2",
+                  "no": "b",
+                  "text": "Diameters of 15th and 5th rings are 0.59×10⁻² m and 0.336×10⁻² m; lens radius 1 m. Find wavelength.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q3-1",
+                  "no": "a",
+                  "text": "Plane transmission diffraction grating spectra and decrease in principal maxima intensity with order.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q3-2",
+                  "no": "b",
+                  "text": "Derive dispersive power.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q4-1",
+                  "no": "a",
+                  "text": "Half-shade polarimeter principle, construction and limitations.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q4-2",
+                  "no": "b",
+                  "text": "35 cm tube, rotation 20°, specific rotation 60°; calculate sugar-solution strength.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q5-1",
+                  "no": "a",
+                  "text": "Einstein coefficients and their relation.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q5-2",
+                  "no": "b",
+                  "text": "He–Ne laser principle and working (conceptual).",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "Optical-fibre principle, acceptance angle, numerical aperture, medical and communication uses.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q7-1",
+                  "no": "a",
+                  "text": "Energy density of electric field in dielectric.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q7-2",
+                  "no": "b",
+                  "text": "Identify three electric vectors and derive their relation.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q8-1",
+                  "no": "a",
+                  "text": "Relativistic variation of mass with velocity.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q8-2",
+                  "no": "b",
+                  "text": "Mass–energy equivalence.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqc76e6509c21ba9b9cc8402147-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q9-1",
+                  "no": "a",
+                  "text": "London equations, Meissner effect and flux penetration.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqc76e6509c21ba9b9cc8402147-visual-q9-2",
+                  "no": "b",
+                  "text": "Property changes from normal to superconducting state.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four sections/units.",
+      "reviewSource": "Manually inspected every page of the original scan",
+      "reviewNote": "Study prompts reconstructed from visible scans; consult source for exact wording. ",
+      "mockReady": true
     }
   ],
   "dates": []
