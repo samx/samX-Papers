@@ -1051,19 +1051,198 @@
     },
     {
       "id": "pyqb4c2d9f38bc6187c179a521c0",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Programming for Problem Solving",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2019,
       "session": "May",
-      "sem": "?",
-      "code": "3011",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 2,
+      "code": "ESC-CSE-101-G (3011)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_PPS_May_2019_3011.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-1",
+                  "no": "a",
+                  "text": "C data types.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-2",
+                  "no": "b",
+                  "text": "Storage classes.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-3",
+                  "no": "c",
+                  "text": "Loops in C.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-4",
+                  "no": "d",
+                  "text": "Character arrays and strings.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-5",
+                  "no": "e",
+                  "text": "Union.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q1-6",
+                  "no": "f",
+                  "text": "Dynamic memory allocation.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "Describe C data types.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q3-1",
+                  "no": "a",
+                  "text": "Type conversions with example.",
+                  "marks": 7
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q3-2",
+                  "no": "b",
+                  "text": "Arithmetic expressions in C.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "Explain conditional and branching statements.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "Explain types of C loops.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Define arrays and explain function parameter passing with example.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q7-1",
+                  "no": "a",
+                  "text": "Reference-style parameter passing with pointers and example.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q7-2",
+                  "no": "b",
+                  "text": "Write a C Fibonacci-series program.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Explain pointers and their role in self-referential structures.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q9-1",
+                  "no": "a",
+                  "text": "Dynamic memory allocation.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyqb4c2d9f38bc6187c179a521c0-visual-q9-2",
+                  "no": "b",
+                  "text": "File handling.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Study prompts reconstructed from the visible source; refer to the paper image for exact wording.",
+      "reviewSource": "Manually inspected original scan images",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyq55aa41d1ca148bdc9f2dac20c",
@@ -2105,35 +2284,545 @@
     },
     {
       "id": "pyqad5ef75e8b3d7b5cc6e72aba5",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
-      "code": "24003",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-F (24003)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_I_Dec_2018_24003.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-1",
+                  "no": "a",
+                  "text": "Division of wavefront versus amplitude.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-2",
+                  "no": "b",
+                  "text": "Quarter-wave plate.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-3",
+                  "no": "c",
+                  "text": "Rayleigh resolution criterion.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-4",
+                  "no": "d",
+                  "text": "Fraunhofer versus Fresnel diffraction.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-5",
+                  "no": "e",
+                  "text": "Pumping and population inversion.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-6",
+                  "no": "f",
+                  "text": "Total internal reflection and conditions.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-7",
+                  "no": "g",
+                  "text": "Relative permittivity 1.7: find electric susceptibility.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-8",
+                  "no": "h",
+                  "text": "Einstein special-relativity postulates.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-9",
+                  "no": "i",
+                  "text": "Find T when critical field is 5/9 of its value at 0 K, T_c=6 K.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q1-10",
+                  "no": "j",
+                  "text": "Four laser applications.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q2-1",
+                  "no": "a",
+                  "text": "Newton rings, diameters of dark/bright rings and wavelength measurement.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q2-2",
+                  "no": "b",
+                  "text": "Fresnel biprism fringe width 0.195 mm; find new width if slit–biprism distance is 0.75 of original with slit–screen distance fixed.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q3-1",
+                  "no": "a",
+                  "text": "Single-slit Fraunhofer diffraction intensity distribution with diagram.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q3-2",
+                  "no": "b",
+                  "text": "Grating dispersive power and derivation.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q4-1",
+                  "no": "a",
+                  "text": "Nicol prism construction and action.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q4-2",
+                  "no": "b",
+                  "text": "Laurent half-shade polarimeter working.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q5-1",
+                  "no": "a",
+                  "text": "He–Ne laser working principle and energy-level diagram.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q5-2",
+                  "no": "b",
+                  "text": "Stimulated absorption, stimulated/spontaneous emission and Einstein coefficient relation.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q6-1",
+                  "no": "a",
+                  "text": "Acceptance angle and numerical aperture derivations.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q6-2",
+                  "no": "b",
+                  "text": "Electrostatic energy in a dielectric.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q7-1",
+                  "no": "a",
+                  "text": "Electric intensity E, polarization P and displacement D; establish relation.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q7-2",
+                  "no": "b",
+                  "text": "Clausius–Mossotti relation.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q8-1",
+                  "no": "a",
+                  "text": "Lorentz transformation derivation.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q8-2",
+                  "no": "b",
+                  "text": "Particle with rest mass m₀ and speed √3 c/2: calculate relativistic mass, momentum, total and kinetic energy.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q9-1",
+                  "no": "a",
+                  "text": "London equations and penetration depth.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyqad5ef75e8b3d7b5cc6e72aba5-visual-q9-2",
+                  "no": "b",
+                  "text": "Einstein mass-energy relation.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Study prompts reconstructed from the visible source; refer to the paper image for exact wording.",
+      "reviewSource": "Manually inspected original scan images",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyq2b71beeb5744380566bfbc9e1",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Programming for Problem Solving",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "?",
-      "code": "3012",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "ESC-CSE-102-G (3012)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_PPS_Dec_2018_3012.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-1",
+                  "no": "a",
+                  "text": "CPU.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-2",
+                  "no": "b",
+                  "text": "Computer input/output devices.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-3",
+                  "no": "c",
+                  "text": "Flowchart symbols.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-4",
+                  "no": "d",
+                  "text": "C keywords.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-5",
+                  "no": "e",
+                  "text": "For loop in C.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q1-6",
+                  "no": "f",
+                  "text": "Strings.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2-1",
+                  "no": "a",
+                  "text": "Convert 89₁₀ to binary.",
+                  "marks": 3
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2-2",
+                  "no": "b",
+                  "text": "Convert (0.1101)₂ to decimal.",
+                  "marks": 3
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2-3",
+                  "no": "c",
+                  "text": "Add (1110101)₂ and (1011111)₂.",
+                  "marks": 3
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2-4",
+                  "no": "d",
+                  "text": "Convert (1110111.11011)₂ to octal.",
+                  "marks": 3
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q2-5",
+                  "no": "e",
+                  "text": "Add (11011)₂ and (10100)₂.",
+                  "marks": 3
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Describe functional units of a computer with diagram.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "Compare flowchart and algorithm; design an algorithm and flowchart for simple interest.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q5-1",
+                  "no": "a",
+                  "text": "Basic input/output functions.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q5-2",
+                  "no": "b",
+                  "text": "Keywords.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q5-3",
+                  "no": "c",
+                  "text": "Syntax and logical errors.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q6-1",
+                  "no": "a",
+                  "text": "Loop definition and for-loop syntax with example.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q6-2",
+                  "no": "b",
+                  "text": "C program to classify a number as zero, positive or negative.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q7-1",
+                  "no": "a",
+                  "text": "While versus do-while with example.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q7-2",
+                  "no": "b",
+                  "text": "Program to check whether a number is even or odd.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q8-1",
+                  "no": "a",
+                  "text": "Array declaration and initialization with example.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q8-2",
+                  "no": "b",
+                  "text": "Recursive factorial program.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2b71beeb5744380566bfbc9e1-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q9-1",
+                  "no": "a",
+                  "text": "Program to test palindrome string.",
+                  "marks": 7
+                },
+                {
+                  "id": "pyq2b71beeb5744380566bfbc9e1-visual-q9-2",
+                  "no": "b",
+                  "text": "Define function and compare value versus reference-style passing with examples.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Study prompts reconstructed from the visible source; refer to the paper image for exact wording.",
+      "reviewSource": "Manually inspected original scan images",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyq3820b1a22ac72d0ad7ab506cc",
@@ -2576,19 +3265,225 @@
     },
     {
       "id": "image-paper-27",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2017,
       "session": "Dec",
-      "sem": "1",
-      "code": "24002",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101-F (24002)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_24002_Dec-2017_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "image-paper-27-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q1-1",
+                  "no": "a",
+                  "text": "Convergence of Σ 1/(√n+√(n+1)).",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q1-2",
+                  "no": "b",
+                  "text": "Find λ,μ for a unique solution of x+y+z=6, x+2y+3z=10, x+2y+λz=μ.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q1-3",
+                  "no": "c",
+                  "text": "Given x=r cosθ,y=r sinθ, find ∂²r/∂x² and ∂²θ/∂y².",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q1-4",
+                  "no": "d",
+                  "text": "Beta and Gamma definitions and relation.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "image-paper-27-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q2-1",
+                  "no": "a",
+                  "text": "Convergence of x/(2√3)+x²/(3√4)+x³/(4√5)+…",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q2-2",
+                  "no": "b",
+                  "text": "Convergence of Σ n!xⁿ/(n+1)ⁿ.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-27-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "Test absolute convergence and convergence of Σ from n=2 of (−1)ⁿ/[n(log n)²].",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "image-paper-27-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q4-1",
+                  "no": "a",
+                  "text": "Rank of [[1,2,0,−1],[3,4,1,2],[−2,3,2,5]] via normal form.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q4-2",
+                  "no": "b",
+                  "text": "Linear dependence and relation of (1,2,1),(2,1,4),(4,5,6),(1,8,−3).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-27-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "Diagonalize [[3,−1,1],[−1,5,−1],[1,−1,3]] and calculate A⁴.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "image-paper-27-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q6-1",
+                  "no": "a",
+                  "text": "Expand sin x about π/2 using Taylor and approximate sin 91° to four decimals.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q6-2",
+                  "no": "b",
+                  "text": "Curvature radius of r=a(1+cosθ).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-27-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q7-1",
+                  "no": "a",
+                  "text": "Maximum and minimum distances from (3,4,12) to x²+y²+z²=1.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q7-2",
+                  "no": "b",
+                  "text": "Evaluate ∫₀^(π/2) log(1+a sin²x)/sin²x dx.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "image-paper-27-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q8-1",
+                  "no": "a",
+                  "text": "Volume of a spherical cap of height h, sphere radius a.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q8-2",
+                  "no": "b",
+                  "text": "Volume generated by revolving cardioid r=a(1+cosθ) about the initial line, using double integration.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-27-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-27-visual-q9-1",
+                  "no": "a",
+                  "text": "Evaluate ∬r³ dr dθ between r=2cosθ and r=4cosθ.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-27-visual-q9-2",
+                  "no": "b",
+                  "text": "Change order of integration in the improper exponential integral shown in Q9(b); exponent unclear, consult source.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Question concepts and readable expressions reconstructed from the themed image; some derivation notation requires checking against the source. Full exam mock disabled until original scan is verified.",
+      "reviewSource": "Manually inspected saved Midnight Frost themed image",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyq9d0f604db0fd154a69d9a5402",
@@ -2922,35 +3817,552 @@
     },
     {
       "id": "pyqceaa1bf88fa1734f4d8162cf1",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2016,
       "session": "Dec",
-      "sem": "1",
-      "code": "24002",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101-F (24002)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_24002_Dec-2016_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-1",
+                  "no": "a",
+                  "text": "Convergence of (√2−1)/(3³−1)+(√3−1)/(4³−1)+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-2",
+                  "no": "b",
+                  "text": "Maclaurin expansion of log(1+x); check printed signs in source.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-3",
+                  "no": "c",
+                  "text": "Axis-parallel asymptotes of x²y²−x²y−xy²+x+y+1=0.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-4",
+                  "no": "d",
+                  "text": "Rank of [[1,2,3,4],[−2,0,5,7]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-5",
+                  "no": "e",
+                  "text": "Cayley–Hamilton to find A⁶ for [[2,1],[5,−2]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-6",
+                  "no": "f",
+                  "text": "Cartesian-to-cylindrical and spherical coordinate relations.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-7",
+                  "no": "g",
+                  "text": "Beta and Gamma functions.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q1-8",
+                  "no": "h",
+                  "text": "Leibniz theorem for nth derivative of a product.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q2-1",
+                  "no": "a",
+                  "text": "Convergence with nth term √(n⁴+1)−√(n⁴−1).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q2-2",
+                  "no": "b",
+                  "text": "Convergence of 2x+9x²/8+64x³/81+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q3-1",
+                  "no": "a",
+                  "text": "Absolute or conditional convergence of 2−4/2!+8/3!−16/4!+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q3-2",
+                  "no": "b",
+                  "text": "Convergence of 1/(1−x)+1/[2(1−x)²]+1/[3(1−x)³]+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q4-1",
+                  "no": "a",
+                  "text": "Find nonsingular P,Q for normal form of [[0,2,3,4],[2,3,5,4],[4,8,13,12]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q4-2",
+                  "no": "b",
+                  "text": "Find λ for a unique solution of λx+2y−2z=1, 4x+2λy−z=2, 6x+6y+λz=3; solve at λ=2.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q5-1",
+                  "no": "a",
+                  "text": "For nonsingular A with eigenvalue λ, prove λ−1 is an eigenvalue of A−I and det(A)/λ of adj(A).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q5-2",
+                  "no": "b",
+                  "text": "Verify Cayley–Hamilton and find inverse of [[1,2,0],[2,−1,0],[0,0,−1]].",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q6-1",
+                  "no": "a",
+                  "text": "For log y=tan⁻¹x, derive the nth-derivative recurrence and find y₃,y₄,y₅ at x=0; use printed recurrence.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q6-2",
+                  "no": "b",
+                  "text": "Prove ρ=CD³/(ab) for ellipse x²/a²+y²/b²=1 and conjugate semidiameter CD.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q6-3",
+                  "no": "c",
+                  "text": "Expand eˣ log(1+y) up to total degree three.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q7-1",
+                  "no": "a",
+                  "text": "For u=tan⁻¹[(x³+y³)/(x−y)], establish the first- and second-order partial derivative identities from the source.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q7-2",
+                  "no": "b",
+                  "text": "Find least-material dimensions of an open-top rectangular box of volume 32 cm³.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q8-1",
+                  "no": "a",
+                  "text": "Area between y=4−x² and y=x.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q8-2",
+                  "no": "b",
+                  "text": "Volume by double integration of ellipse x²/a²+y²/b²=1 revolved about y-axis.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q9-1",
+                  "no": "a",
+                  "text": "Volume of ellipsoid x²/a²+y²/b²+z²/c²=1.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqceaa1bf88fa1734f4d8162cf1-visual-q9-2",
+                  "no": "b",
+                  "text": "Prove Beta–Gamma relation and evaluate Γ(1/2).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Question concepts and readable expressions reconstructed from the themed image; some derivation notation requires checking against the source. Full exam mock disabled until original scan is verified.",
+      "reviewSource": "Manually inspected saved Midnight Frost themed image",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Physics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2016,
       "session": "Dec",
-      "sem": "1",
-      "code": "24003",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "PHY-101-F (24003)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Physics_I_Dec_2016_24003.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-1",
+                  "no": "a",
+                  "text": "Refracting angle of Fresnel biprism.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-2",
+                  "no": "b",
+                  "text": "Cause of colours in soap films.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-3",
+                  "no": "c",
+                  "text": "Rayleigh resolution criterion.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-4",
+                  "no": "d",
+                  "text": "Factors affecting grating resolving power.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-5",
+                  "no": "e",
+                  "text": "Optical activity.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-6",
+                  "no": "f",
+                  "text": "Optical pumping.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-7",
+                  "no": "g",
+                  "text": "Dielectric losses.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-8",
+                  "no": "h",
+                  "text": "Polar molecules with example.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-9",
+                  "no": "i",
+                  "text": "Source asks about mass of a photon at 500 MeV; check the flawed wording before solving.",
+                  "marks": 2
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q1-10",
+                  "no": "j",
+                  "text": "Assumptions of Lorentz transformations.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q2-1",
+                  "no": "a",
+                  "text": "Michelson interferometer and wavelength measurement.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q2-2",
+                  "no": "b",
+                  "text": "Colour of thin films.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q3-1",
+                  "no": "a",
+                  "text": "Single-slit Fraunhofer diffraction; derive approximate relative maxima intensities 1:4/(9π²):4/(25π²):4/(49π²):…",
+                  "marks": 16
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q3-2",
+                  "no": "b",
+                  "text": "Radius of first half-period zone for focal length 50 cm and wavelength 5000 Å.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "Double refraction and production of polarized light.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q5-1",
+                  "no": "a",
+                  "text": "Einstein coefficients and their relation.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q5-2",
+                  "no": "b",
+                  "text": "Ruby laser principle and components (conceptual).",
+                  "marks": 12
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q6-1",
+                  "no": "a",
+                  "text": "Numerical aperture, acceptance angle and fibre modes.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q6-2",
+                  "no": "b",
+                  "text": "Optical-fibre applications.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q7-1",
+                  "no": "a",
+                  "text": "Dielectric losses.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q7-2",
+                  "no": "b",
+                  "text": "Gauss law in dielectrics.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q8-1",
+                  "no": "a",
+                  "text": "Michelson–Morley experiment objective and conclusions.",
+                  "marks": 14
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q8-2",
+                  "no": "b",
+                  "text": "Electron with momentum 10m₀c: find velocity and energy.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q9-1",
+                  "no": "a",
+                  "text": "Experimental overview of superconductivity.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq6b5dd1d8a9ef3ae820a9fd9fe-visual-q9-2",
+                  "no": "b",
+                  "text": "London equations and applications.",
+                  "marks": 14
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Original scan inspected. Q1(i) uses problematic photon-mass wording; refer to original and instructor clarification. Mock disabled.",
+      "reviewSource": "Manually inspected original scan images",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyqbe4901c9cdef8b2787d6c31f5",
@@ -3567,19 +4979,281 @@
     },
     {
       "id": "pyq192a71d1943dd475d6a47c904",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2014,
       "session": "Dec",
-      "sem": "1",
-      "code": "24002",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101-F (24002)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_24002_Dec-2014_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-1",
+                  "no": "a",
+                  "text": "Sum and product of eigenvalues of 3×3 and 4×4 identity matrices.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-2",
+                  "no": "b",
+                  "text": "Radius-of-curvature formulas for implicit and parametric curves.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-3",
+                  "no": "c",
+                  "text": "First and second derivatives from log z=x+y+z.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-4",
+                  "no": "d",
+                  "text": "Cartesian, cylindrical and spherical coordinate relationships.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-5",
+                  "no": "e",
+                  "text": "Rank of [[3,1,2,4],[−1,0,4,9]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-6",
+                  "no": "f",
+                  "text": "Define Beta and Gamma functions.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-7",
+                  "no": "g",
+                  "text": "Use Cayley–Hamilton to find A⁸ for [[1,2],[2,−1]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q1-8",
+                  "no": "h",
+                  "text": "Maclaurin expansion of log(1−x).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q2-1",
+                  "no": "a",
+                  "text": "Convergence of x+2x²+3x³+4x⁴+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q2-2",
+                  "no": "b",
+                  "text": "Show Σ(−1)^(n−1)sin(1/n) is conditionally convergent; test Σ(∛(n³+1)−n).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q3-1",
+                  "no": "a",
+                  "text": "Convergence of x²/(2 log 2)+x³/(3 log 3)+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q3-2",
+                  "no": "b",
+                  "text": "Absolute convergence of sin x/1³−sin 2x/2³+sin 3x/3³−…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q4-1",
+                  "no": "a",
+                  "text": "Rank of [[3,−1,2],[−6,2,4],[−3,1,2]] via normal form.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q4-2",
+                  "no": "b",
+                  "text": "Classify solutions for 2x+3y+5z=9, 7x+3y−2z=8, 2x+3y+λz=μ.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q5-1",
+                  "no": "a",
+                  "text": "Eigenvalues and eigenvectors of [[−2,2,−3],[2,1,−6],[−1,−2,0]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q5-2",
+                  "no": "b",
+                  "text": "Canonical form and transformation of 3x²+5y²+3z²−2yz+2zx−2xy.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q6-1",
+                  "no": "a",
+                  "text": "Curvature radius for rⁿ=aⁿ cos(nθ).",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q6-2",
+                  "no": "b",
+                  "text": "Asymptotes of (x+y)²(x+y+2)=x+9y−2.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q6-3",
+                  "no": "c",
+                  "text": "Euler homogeneous-function theorem; apply to u=sin⁻¹[(x²+y²)/(x−y)].",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q7-1",
+                  "no": "a",
+                  "text": "Nearest points on z²=xy+1 to the origin.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q7-2",
+                  "no": "b",
+                  "text": "Prove the derivative identity for x²/(a²+u)+y²/(b²+u)+z²/(c²+u)=1; check the target identity in the image.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q8-1",
+                  "no": "a",
+                  "text": "Change order in ∫₀∞∫₀ˣ xe^(−x²/y)dy dx.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q8-2",
+                  "no": "b",
+                  "text": "Prove the Gamma duplication formula.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq192a71d1943dd475d6a47c904-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q9-1",
+                  "no": "a",
+                  "text": "Volume of x²+y²+z²=a².",
+                  "marks": null
+                },
+                {
+                  "id": "pyq192a71d1943dd475d6a47c904-visual-q9-2",
+                  "no": "b",
+                  "text": "Surface area of the sphere x²+y²+z²=a² inside x²+y²=ax.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Question concepts and readable expressions reconstructed from the themed image; some derivation notation requires checking against the source. Full exam mock disabled until original scan is verified.",
+      "reviewSource": "Manually inspected saved Midnight Frost themed image",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyqc6e1099ef18917f6204e2bbd9",
@@ -4111,35 +5785,481 @@
     },
     {
       "id": "pyq7eb46cd1c3304751639bf57dd",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2013,
       "session": "Dec",
-      "sem": "1",
-      "code": "1982",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101(E) (1982)",
+      "scheme": "E",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_1982_Dec-2013_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Part A",
+          "questions": [
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q1-1",
+                  "no": "a",
+                  "text": "Test convergence of the power series 1/2+(2/3)x+(3/4)²x²+(4/5)³x³+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q1-2",
+                  "no": "b",
+                  "text": "Test convergence of x²/6−2x³/11+3x⁴/16−4x⁵/21+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q2-1",
+                  "no": "a",
+                  "text": "Test convergence of x−x²/2+x³/3−x⁴/4+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q2-2",
+                  "no": "b",
+                  "text": "Find extrema of sin x+sin y+sin(x+y).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q3-1",
+                  "no": "a",
+                  "text": "Taylor-expand sin x about π/2 and estimate sin 91°.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q3-2",
+                  "no": "b",
+                  "text": "Prove the curvature relation ρ²∝(SP)³ for y²=4ax.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q4-1",
+                  "no": "a",
+                  "text": "Prove the partial-derivative identity in Q4(a) using the substitution shown in the source; the image does not fully specify both variables.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q4-2",
+                  "no": "b",
+                  "text": "Prove the second-order homogeneous-function identity for the inverse cosecant expression in Q4(b); consult source notation.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Part B",
+          "questions": [
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q5-1",
+                  "no": "a",
+                  "text": "Change integration order and evaluate ∫₀¹ ∫ₓ²^(2−x) xy dy dx (inner lower limit x²).",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q5-2",
+                  "no": "b",
+                  "text": "Use double integration to find the area between y²=4ax and x²=4ay.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q6-1",
+                  "no": "a",
+                  "text": "Volume common to cylinders x²+y²=a² and x²+z²=a².",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q6-2",
+                  "no": "b",
+                  "text": "Prove the Gamma duplication formula Γ(m)Γ(m+1/2)=√π Γ(2m)/2^(2m−1).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q7-1",
+                  "no": "a",
+                  "text": "Directional derivative of f=x²−y²+2z² at P(1,2,3) towards Q(5,0,4).",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q7-2",
+                  "no": "b",
+                  "text": "Define curl and prove curl curl F=grad(div F)−∇²F.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq7eb46cd1c3304751639bf57dd-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q8-1",
+                  "no": "a",
+                  "text": "Verify divergence theorem for F=(4x,−2y²,z²) over x²+y²≤4, 0≤z≤3.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq7eb46cd1c3304751639bf57dd-visual-q8-2",
+                  "no": "b",
+                  "text": "Apply Green's theorem to ∮[(3x²−8y²)dx+(4y−6xy)dy] over the triangle x=0, y=0, x+y=1.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Question concepts and readable expressions reconstructed from the themed image; some derivation notation requires checking against the source. Full exam mock disabled until original scan is verified.",
+      "reviewSource": "Manually inspected saved Midnight Frost themed image",
+      "choiceRule": "two-parts",
+      "mockReady": false,
+      "instructions": "Attempt five questions, with at least two from each part."
     },
     {
       "id": "pyq19bd4c1b5b511d86e7a736685",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2013,
       "session": "Dec",
-      "sem": "1",
-      "code": "24002",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101-F (24002)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_24002_Dec-2013_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-1",
+                  "no": "a",
+                  "text": "Product of eigenvalues of a singular matrix.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-2",
+                  "no": "b",
+                  "text": "Use Cayley–Hamilton to find A⁴ for A=[[2,1],[5,−2]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-3",
+                  "no": "c",
+                  "text": "Test convergence of (√2−1)/(3³−1)+(√3−1)/(4³−1)+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-4",
+                  "no": "d",
+                  "text": "Axis-parallel asymptotes of x²y²−x²y−xy²+x+y+1=0.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-5",
+                  "no": "e",
+                  "text": "Maclaurin expansion of aˣ.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-6",
+                  "no": "f",
+                  "text": "For u=tan⁻¹[(x³+y³)/(x−y)], prove x uₓ+y uᵧ=sin 2u.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-7",
+                  "no": "g",
+                  "text": "Volume-of-revolution formulas about both coordinate axes.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q1-8",
+                  "no": "h",
+                  "text": "State the p-test.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q2-1",
+                  "no": "a",
+                  "text": "Convergence of 1+(α+1)/(β+1)+[(α+1)(2α+1)]/[(β+1)(2β+1)]+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q2-2",
+                  "no": "b",
+                  "text": "Convergence of x+(2x)²/2!+(3x)³/3!+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q3-1",
+                  "no": "a",
+                  "text": "Absolute or conditional convergence of x²/6−2x³/11+3x⁴/16−…",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q3-2",
+                  "no": "b",
+                  "text": "Convergence of 1/2+(2/3)x+(3/4)²x²+(4/5)³x³+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q4-1",
+                  "no": "a",
+                  "text": "Find eigenvalues and eigenvectors of [[8,−6,2],[−6,7,−4],[2,−4,3]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q4-2",
+                  "no": "b",
+                  "text": "Find rank and nonsingular P,Q that reduce [[1,2,3],[3,2,1],[1,3,2],[2,1,3]] to normal form.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q5-1",
+                  "no": "a",
+                  "text": "Find characteristic equation and inverse of [[1,3,7],[4,2,3],[1,2,1]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q5-2",
+                  "no": "b",
+                  "text": "Test linear dependence and find a relation for (1,2,1),(2,1,4),(4,5,6),(1,8,−3).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q6-1",
+                  "no": "a",
+                  "text": "Prove the second-order partial derivative identity for u=sin⁻¹[(x+y)/(√x−√y)] as shown in Q6(a).",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q6-2",
+                  "no": "b",
+                  "text": "Extrema of sin x+sin y+sin(x+y).",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q6-3",
+                  "no": "c",
+                  "text": "Use Taylor expansion to establish the sine addition formula and estimate sin 46°.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q7-1",
+                  "no": "a",
+                  "text": "Curvature at the ends of a focal chord: prove ρ₁^(−2/3)+ρ₂^(−2/3)=2a^(−2/3).",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q7-2",
+                  "no": "b",
+                  "text": "Prove ∫₀∞ tan⁻¹(ax)/[x(1+x²)] dx=(π/2)log(1+a), a>0.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q8-1",
+                  "no": "a",
+                  "text": "Change order to evaluate ∫₀¹∫ₓ^√(2−x²) x/√(x²+y²) dy dx.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q8-2",
+                  "no": "b",
+                  "text": "Area inside r=a sin θ and outside r=a(1−cos θ).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq19bd4c1b5b511d86e7a736685-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q9-1",
+                  "no": "a",
+                  "text": "Volume of ellipsoid x²/a²+y²/b²+z²/c²=1.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq19bd4c1b5b511d86e7a736685-visual-q9-2",
+                  "no": "b",
+                  "text": "Prove B(m,n)=Γ(m)Γ(n)/Γ(m+n) and evaluate Γ(1/2).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Question concepts and readable expressions reconstructed from the themed image; some derivation notation requires checking against the source. Full exam mock disabled until original scan is verified.",
+      "reviewSource": "Manually inspected saved Midnight Frost themed image",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; choose one question from each section or unit (five in total)."
     },
     {
       "id": "pyqfcf2850af08f669c5184c6f2d",

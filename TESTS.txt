@@ -1,1 +1,1 @@
-Static syntax and data tests passed. {"catalog":45,"reviewed":16,"questions":143,"repeatCandidates":30,"topicMatches":64,"pending":29}. Explicit subpart marks sum to question totals. Unreviewed source entries contain no active questions. Browser E2E and Cloudinary availability not verified.
+Static JS syntax, source gating, paper filter and submark tests passed. {"catalog":45,"reviewed":25,"questions":223,"repeatCandidates":34,"topicMatches":77,"pending":20}
