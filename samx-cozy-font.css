@@ -1,5 +1,0 @@
-/* Body typography only: keep Fredoka headings, paper images and formulas intact. */
-html[data-samx-app],html[data-aurora-companion]{--sx-body:'Balsamiq Sans',system-ui,sans-serif!important;--aurora-body:'Balsamiq Sans',system-ui,sans-serif!important;--hand:'Balsamiq Sans',system-ui,sans-serif;--sans:'Balsamiq Sans',system-ui,sans-serif}
-html body{font-family:'Balsamiq Sans',system-ui,sans-serif!important}
-html body :is(input,select,textarea,.muted){font-family:'Balsamiq Sans',system-ui,sans-serif!important}
-html body [data-sx-full-toggle]{display:none!important}

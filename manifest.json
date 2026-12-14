@@ -1,11 +1,11 @@
 {
   "name": "SamX Papers",
   "short_name": "SamX Papers",
-  "start_url": "./#papers",
+  "start_url": "./pyqs/",
   "scope": "./",
   "display": "fullscreen",
-  "background_color": "#f7f3fd",
-  "theme_color": "#eee7fa",
+  "background_color": "#f5f5ff",
+  "theme_color": "#151942",
   "icons": [
     {
       "src": "samx-round-icon.svg",

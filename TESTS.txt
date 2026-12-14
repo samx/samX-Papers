@@ -1,3 +1,6 @@
-PASS: JavaScript syntax; simulated runtime checks for bulk text/JSON import, metadata, OR flags and placement, marks, equation markup, image add/remove data, local publish, bookmarks, export round-trip, legacy section migration, continuous editor and Home-only timer.
-PASS: Optional instructions at paper, question and part level; text import, repeat instruction lines, editor fields, blank omission, HTML escaping, export/re-import preservation; route-only entrance motion and reduced-motion logic.
-NOT VERIFIED: Real-browser rendering, actual animation appearance, file picker, device layout and MathJax visual output. Chromium navigation failed in this environment; no deployment was performed.
+Cleanup verification (static and data checks; browser E2E not claimed)
+- One full reader at pyqs/index.html; legacy routes are redirects.
+- library.json retained unchanged; MathJax and icon retained.
+- No tracked PDF existed on the inspected main branch.
+- Existing smart question progress keys retained; mapped legacy paper saves migrate once.
+- Optional original sources retained; no external Cloudinary assets or PDF links deleted.
