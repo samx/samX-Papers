@@ -1,1 +1,1 @@
-Static checks: inline scripts parse; visual-source-v1 library contains 45 source entries, 3 reviewed papers, 27 question groups, 42 source-only entries with no questions. Verified equal question marks and old OCR exclusion. Browser E2E and external image loading not verified.
+Static syntax and data tests passed. {"catalog":45,"reviewed":16,"questions":143,"repeatCandidates":30,"topicMatches":64,"pending":29}. Explicit subpart marks sum to question totals. Unreviewed source entries contain no active questions. Browser E2E and Cloudinary availability not verified.

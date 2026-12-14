@@ -475,9 +475,9 @@
           ]
         }
       ],
-      "reviewSource": "Original scan image visually inspected; themed Cloudinary image unavailable",
+      "reviewSource": "Themed Midnight Frost image and original scan visually compared",
       "instructions": "Attempt five questions: Q1 is compulsory; choose one question from each of the four sections/units. All five attempted questions carry equal total marks.",
-      "reviewNote": "Study prompts manually reconstructed from the visible source. Consult the original for exact wording."
+      "reviewNote": "Study prompts reconstructed from both visible sources; consult the original for exact wording."
     },
     {
       "id": "pyqe6997bca23577ba82453fd85a",
@@ -545,19 +545,185 @@
     },
     {
       "id": "pyq2feffe1595005a7e370a41b46",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Workshop Technology",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2023,
       "session": "Nov",
-      "sem": "?",
+      "sem": 1,
       "code": "3013",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Workshop_Technology_Nov_2023.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-1",
+                  "no": "a",
+                  "text": "Benefits of plant layout.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-2",
+                  "no": "b",
+                  "text": "Define extrusion.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-3",
+                  "no": "c",
+                  "text": "Define forging.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-4",
+                  "no": "d",
+                  "text": "Define a foundry pattern.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-5",
+                  "no": "e",
+                  "text": "Meaning of casting.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q1-6",
+                  "no": "f",
+                  "text": "Define welding.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "Explain accident categories and ways to reduce accidents, with examples.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Classify manufacturing processes in detail.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q4-1",
+                  "no": "a",
+                  "text": "Wire drawing and spinning.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q4-2",
+                  "no": "b",
+                  "text": "Timber defects.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "Illustrate sheet-metal operations with sketches.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Illustrate different pattern allowances.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Explain a shaper's principle and parts with a labelled sketch.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Describe arc welding, MIG welding and its applications with a sketch.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2feffe1595005a7e370a41b46-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q9-1",
+                  "no": "a",
+                  "text": "Seam welding.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq2feffe1595005a7e370a41b46-visual-q9-2",
+                  "no": "b",
+                  "text": "Soldering.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: btech-1-sem-workshop-technology-3013-nov-2023__SamX-Mochi-Cozy.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq417da698580bccaf4f9361119",
@@ -625,19 +791,263 @@
     },
     {
       "id": "pyqd7ae46f3888fb9bd49521f74d",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2019,
       "session": "May",
-      "sem": "2",
+      "sem": 2,
       "code": "3006",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem2_May-2019_3006_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-1",
+                  "no": "a",
+                  "text": "Electronegativity.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-2",
+                  "no": "b",
+                  "text": "Factors affecting crystal-field splitting magnitude.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-3",
+                  "no": "c",
+                  "text": "Configuration versus conformation.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-4",
+                  "no": "d",
+                  "text": "Limitations of van der Waals equation.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-5",
+                  "no": "e",
+                  "text": "Water hardness.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q1-6",
+                  "no": "f",
+                  "text": "Bathochromic and hypsochromic shifts.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q2-1",
+                  "no": "a",
+                  "text": "Hydrogen Schrödinger equation, its parameters, radial and angular wave functions.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q2-2",
+                  "no": "b",
+                  "text": "NO molecular orbital diagram, bond order and magnetism.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q3-1",
+                  "no": "a",
+                  "text": "Ionization energy: factors and periodic trends.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q3-2",
+                  "no": "b",
+                  "text": "Polarization and polarizing power.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q4-1",
+                  "no": "a",
+                  "text": "n-Butane conformations and comparative stability.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q4-2",
+                  "no": "b",
+                  "text": "Enantiomers versus diastereomers with example.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q5-1",
+                  "no": "a",
+                  "text": "Organic reaction types and substitution reaction example.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q5-2",
+                  "no": "b",
+                  "text": "Aspirin synthesis concept (course theory).",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q6-1",
+                  "no": "a",
+                  "text": "EDTA hardness estimation principle and procedure.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q6-2",
+                  "no": "b",
+                  "text": "Critical constants and derivation of their relationship.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q7-1",
+                  "no": "a",
+                  "text": "Zeolite softening.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q7-2",
+                  "no": "b",
+                  "text": "Pitting and galvanic corrosion mechanisms.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q8-1",
+                  "no": "a",
+                  "text": "IR spectroscopy applications.",
+                  "marks": 9
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q8-2",
+                  "no": "b",
+                  "text": "Flame photometry: definition, principle and uses.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q9-1",
+                  "no": "a",
+                  "text": "Chemical shift and influencing factors.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyqd7ae46f3888fb9bd49521f74d-visual-q9-2",
+                  "no": "b",
+                  "text": "Magnetic resonance imaging.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem2_May-2019_3006_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyqb4c2d9f38bc6187c179a521c0",
@@ -657,67 +1067,992 @@
     },
     {
       "id": "pyq55aa41d1ca148bdc9f2dac20c",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Workshop Technology",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2019,
       "session": "May",
-      "sem": "?",
+      "sem": 2,
       "code": "3013",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Workshop_Technology_May_2019.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-1",
+                  "no": "a",
+                  "text": "Define fettling in casting.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-2",
+                  "no": "b",
+                  "text": "Define extrusion.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-3",
+                  "no": "c",
+                  "text": "Purpose of flux during welding.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-4",
+                  "no": "d",
+                  "text": "List lathe operations.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-5",
+                  "no": "e",
+                  "text": "Causes of accidents.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q1-6",
+                  "no": "f",
+                  "text": "Define piercing.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "Explain additive manufacturing and workplace safety methods.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Identify accident types and how to minimize them, with examples.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "Illustrate sheet-metal operations with sketches.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "Discuss rolling, forging, drawing, wire drawing, spinning, timber types and timber defects.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Describe foundry pattern types and allowances.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Explain the cupola furnace with sketches, casting defects and remedies.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q8-1",
+                  "no": "a",
+                  "text": "Compare arc and gas welding.",
+                  "marks": 7
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q8-2",
+                  "no": "b",
+                  "text": "Compare AC and DC arc welding.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q9-1",
+                  "no": "a",
+                  "text": "Describe MIG welding with a sketch.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq55aa41d1ca148bdc9f2dac20c-visual-q9-2",
+                  "no": "b",
+                  "text": "Compare soldering and brazing.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: btech-2-sem-workshop-technology-3013-may-2019__SamX-Mochi-Dream.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq024128bab235d8f40876e6ddd",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Basic Electrical and Electronics Engineering",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "3010",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2018-12_Midnight_Frost.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-1",
+                  "no": "a",
+                  "text": "Thevenin theorem.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-2",
+                  "no": "b",
+                  "text": "Convert a 5 A source with parallel resistance 20 Ω to its equivalent source.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-3",
+                  "no": "c",
+                  "text": "Transformer EMF derivation.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-4",
+                  "no": "d",
+                  "text": "Ideal versus practical transformer.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-5",
+                  "no": "e",
+                  "text": "Controlling torque methods in instruments.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q1-6",
+                  "no": "f",
+                  "text": "DC machine commutator function.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q2-1",
+                  "no": "a",
+                  "text": "Loop-current method for network analysis.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q2-2",
+                  "no": "b",
+                  "text": "Use node voltage to find the current through 2 Ω in Fig. 1; use the paper image for the circuit.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q3-1",
+                  "no": "a",
+                  "text": "Derive RMS voltage of a sinusoidal half-wave AC signal.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q3-2",
+                  "no": "b",
+                  "text": "Series RLC with R=10 Ω and L=0.5 H: calculate resonant capacitance and inductor/capacitor voltages; frequency and source voltage not shown in this image.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q4-1",
+                  "no": "a",
+                  "text": "25 kVA, 2000/200 V transformer; iron loss 350 W, copper loss 400 W: full-load efficiency at 0.8 lagging PF, maximum efficiency and its load.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q4-2",
+                  "no": "b",
+                  "text": "Autotransformer construction and working.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q5-1",
+                  "no": "a",
+                  "text": "Three-phase power measurement by two wattmeters.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q5-2",
+                  "no": "b",
+                  "text": "50 kVA, 4400/220 V transformer: R₁=3 Ω, R₂=0.009 Ω, X₁=5.2 Ω, X₂=0.015 Ω; equivalent impedance on both sides.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q6-1",
+                  "no": "a",
+                  "text": "Single-phase induction motor operating principle.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq024128bab235d8f40876e6ddd-visual-q6-2",
+                  "no": "b",
+                  "text": "Synchronous generator construction and working.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Describe DC motor operation, labelled diagram and torque-speed characteristics.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Write notes on wire/cable types, power-factor improvement and controlling torque.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq024128bab235d8f40876e6ddd-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Write notes on switch fuse unit, PMMC instruments and MCB.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: BEE_SEM01_2018_DEC_ESC-EE-101-G_PYQ.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures. Some numerical or diagram-dependent details need the source image; timed mock is disabled for this paper.",
+      "choiceRule": "one-per-section",
+      "mockReady": false,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq3718c91f798fae792e6f1dfc2",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2018_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-1",
+                  "no": "a",
+                  "text": "Inhibitors with examples.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-2",
+                  "no": "b",
+                  "text": "Reduced phase rule.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-3",
+                  "no": "c",
+                  "text": "Pilling–Bedworth rule.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-4",
+                  "no": "d",
+                  "text": "Tinning.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-5",
+                  "no": "e",
+                  "text": "Critical temperature.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-6",
+                  "no": "f",
+                  "text": "Significance of flash and fire points.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-7",
+                  "no": "g",
+                  "text": "Tacticity.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-8",
+                  "no": "h",
+                  "text": "Iodine value of lubricants.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-9",
+                  "no": "i",
+                  "text": "Lambert–Beer law.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q1-10",
+                  "no": "j",
+                  "text": "Coagulation.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q2-1",
+                  "no": "a",
+                  "text": "Zn–Mg phase diagram.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q2-2",
+                  "no": "b",
+                  "text": "Degrees of freedom and components with example.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q2-3",
+                  "no": "c",
+                  "text": "Why a eutectic is a mixture rather than a compound.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q3-1",
+                  "no": "a",
+                  "text": "Catalyst meaning and characteristics.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q3-2",
+                  "no": "b",
+                  "text": "Biocatalysts and enzyme lock-and-key model.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q4-1",
+                  "no": "a",
+                  "text": "Breakpoint chlorination.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q4-2",
+                  "no": "b",
+                  "text": "Mixed-bed ionization (as labelled in image).",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q4-3",
+                  "no": "c",
+                  "text": "Reverse osmosis.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q4-4",
+                  "no": "d",
+                  "text": "Caustic embrittlement.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q5-1",
+                  "no": "a",
+                  "text": "Role of lime and soda in water treatment.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q5-2",
+                  "no": "b",
+                  "text": "For 100 mL alkaline water, titration uses 40 mL N/50 H₂SO₄ to phenolphthalein and a further 10 mL to methyl orange. Identify and calculate alkalinity as CaCO₃.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q6-1",
+                  "no": "a",
+                  "text": "Factors affecting corrosion.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q6-2",
+                  "no": "b",
+                  "text": "Microbiological corrosion.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q6-3",
+                  "no": "c",
+                  "text": "Sacrificial-anode protection.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q7-1",
+                  "no": "a",
+                  "text": "Lubricant classification and examples.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q7-2",
+                  "no": "b",
+                  "text": "Emulsions; why graphite and MoS₂ are useful solid lubricants.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q7-3",
+                  "no": "c",
+                  "text": "Importance and measurement of lubricating-oil viscosity.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q8-1",
+                  "no": "a",
+                  "text": "Effect of polymer structure on properties.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q8-2",
+                  "no": "b",
+                  "text": "Rubber vulcanization.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q8-3",
+                  "no": "c",
+                  "text": "PVC preparation concept, properties and uses.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq3718c91f798fae792e6f1dfc2-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q9-1",
+                  "no": "a",
+                  "text": "Lambert and Beer laws and spectroscopy principles.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q9-2",
+                  "no": "b",
+                  "text": "DTA principle, operation and comparison with DSC.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq3718c91f798fae792e6f1dfc2-visual-q9-3",
+                  "no": "c",
+                  "text": "Benefits of spectroscopic over classical methods.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2018_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq8b6bb4b5748e8965d5328417c",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "3006",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2018_3006_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-1",
+                  "no": "a",
+                  "text": "Schrödinger equation for hydrogen.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-2",
+                  "no": "b",
+                  "text": "Ionization energy.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-3",
+                  "no": "c",
+                  "text": "Plane of symmetry.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-4",
+                  "no": "d",
+                  "text": "Corrosion.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-5",
+                  "no": "e",
+                  "text": "Why hard water prevents soap lather.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q1-6",
+                  "no": "f",
+                  "text": "Flame photometry principle.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q2-1",
+                  "no": "a",
+                  "text": "d-orbital splitting in octahedral, tetrahedral and square-planar fields.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q2-2",
+                  "no": "b",
+                  "text": "CO molecular-orbital diagram and stability compared with CO⁺.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q3-1",
+                  "no": "a",
+                  "text": "Effective nuclear charge: calculate for a 2p electron of oxygen (1s² 2s² 2p⁴).",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q3-2",
+                  "no": "b",
+                  "text": "Electronegativity and periodic trends.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q4-1",
+                  "no": "a",
+                  "text": "Structural isomerism versus stereoisomerism with examples.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q4-2",
+                  "no": "b",
+                  "text": "Dissymmetry and optical activity.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q5-1",
+                  "no": "a",
+                  "text": "Types of organic reaction; addition reaction examples.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q5-2",
+                  "no": "b",
+                  "text": "Paracetamol synthesis concept (refer to course theory).",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q6-1",
+                  "no": "a",
+                  "text": "Derive van der Waals equation for n moles.",
+                  "marks": 7
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q6-2",
+                  "no": "b",
+                  "text": "Water hardness: cause, meaning and units.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q7-1",
+                  "no": "a",
+                  "text": "Lime-soda water softening and roles of the reagents.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q7-2",
+                  "no": "b",
+                  "text": "Factors influencing corrosion.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q8-1",
+                  "no": "a",
+                  "text": "Origin, theory and principle of electronic spectra.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q8-2",
+                  "no": "b",
+                  "text": "Molecular vibrations in IR spectroscopy.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq8b6bb4b5748e8965d5328417c-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q9-1",
+                  "no": "a",
+                  "text": "NMR spectroscopy applications.",
+                  "marks": 9
+                },
+                {
+                  "id": "pyq8b6bb4b5748e8965d5328417c-visual-q9-2",
+                  "no": "b",
+                  "text": "Proton shielding/deshielding with diagram.",
+                  "marks": 6
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2018_3006_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyqbdc82f7208502a4474c5d5cbc",
@@ -765,7 +2100,8 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_3007_Dec-2018_Snowy-Village.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "The themed image was inspected but Q1(b)/(c) limit notation is ambiguous. Keep source-only until the original scan is checked."
     },
     {
       "id": "pyqad5ef75e8b3d7b5cc6e72aba5",
@@ -801,35 +2137,442 @@
     },
     {
       "id": "pyq3820b1a22ac72d0ad7ab506cc",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Workshop Technology",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "?",
+      "sem": 1,
       "code": "3013",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Workshop_Technology_Dec_2018.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-1",
+                  "no": "a",
+                  "text": "Define manufacturing processes.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-2",
+                  "no": "b",
+                  "text": "Benefits of plant layout.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-3",
+                  "no": "c",
+                  "text": "Identify four fitting tools.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-4",
+                  "no": "d",
+                  "text": "Arc welding principle.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-5",
+                  "no": "e",
+                  "text": "Resistance welding principle.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q1-6",
+                  "no": "f",
+                  "text": "Meaning of GMAW.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "Discuss plant layout, why it matters and its types.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Explain accidents, common causes and ways to prevent them.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "Compare hot and cold working with diagrams.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "Classify metals and describe common fitting operations.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "List casting processes and explain moulding sand properties.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Explain a lathe's principle and identify parts in a sketch.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Discuss arc welding and TIG welding, with a sketch and applications.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq3820b1a22ac72d0ad7ab506cc-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Describe resistance welding and common welding defects.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: btech-1-sem-workshop-technology-3013-dec-2018__SamX-Green-Bloom.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyqee0ea2f7ed9fac40c55bba06f",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2017,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2017_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-1",
+                  "no": "a",
+                  "text": "Incongruent melting point.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-2",
+                  "no": "b",
+                  "text": "Metastable equilibrium.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-3",
+                  "no": "c",
+                  "text": "Positive and negative catalysis with examples.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-4",
+                  "no": "d",
+                  "text": "Natural water impurities.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-5",
+                  "no": "e",
+                  "text": "Zeolites.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-6",
+                  "no": "f",
+                  "text": "Microbiological corrosion.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-7",
+                  "no": "g",
+                  "text": "Pilling–Bedworth ratio.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-8",
+                  "no": "h",
+                  "text": "Aniline point.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-9",
+                  "no": "i",
+                  "text": "Thermoplastics versus thermosets.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q1-10",
+                  "no": "j",
+                  "text": "Lambert–Beer law.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q2-1",
+                  "no": "a",
+                  "text": "Simple eutectic system and phase-rule application with diagram.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q2-2",
+                  "no": "b",
+                  "text": "Ice–water–vapour system and phase rule with diagram.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q3-1",
+                  "no": "a",
+                  "text": "Catalysis definition and mechanisms of its types.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q3-2",
+                  "no": "b",
+                  "text": "Promoters, inhibitors and catalyst poisons.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q4-1",
+                  "no": "a",
+                  "text": "Boiler scale and sludge formation and prevention.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q4-2",
+                  "no": "b",
+                  "text": "Caustic embrittlement and prevention.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q5-1",
+                  "no": "a",
+                  "text": "Lime-soda softening and its benefits.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q5-2",
+                  "no": "b",
+                  "text": "Breakpoint chlorination.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q6-1",
+                  "no": "a",
+                  "text": "Corrosion-control methods, especially cathodic protection.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q6-2",
+                  "no": "b",
+                  "text": "Differential aeration corrosion.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q7-1",
+                  "no": "a",
+                  "text": "Viscosity index.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q7-2",
+                  "no": "b",
+                  "text": "Acid value.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q7-3",
+                  "no": "c",
+                  "text": "Saponification number.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q7-4",
+                  "no": "d",
+                  "text": "Flash and fire points.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "Classify polymers by structure, synthesis, origin and intermolecular forces.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q9-1",
+                  "no": "a",
+                  "text": "DTA principle, technique and applications.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyqee0ea2f7ed9fac40c55bba06f-visual-q9-2",
+                  "no": "b",
+                  "text": "UV spectroscopy principle, technique and applications.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2017_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "image-paper-27",
@@ -865,19 +2608,317 @@
     },
     {
       "id": "pyq99d00ca93a52e4cc2ceab89e3",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2016,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2016_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-1",
+                  "no": "a",
+                  "text": "Degrees of freedom.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-2",
+                  "no": "b",
+                  "text": "Enzymes.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-3",
+                  "no": "c",
+                  "text": "Why hardness is expressed as CaCO₃.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-4",
+                  "no": "d",
+                  "text": "Breakpoint chlorination.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-5",
+                  "no": "e",
+                  "text": "Corrosion.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-6",
+                  "no": "f",
+                  "text": "Galvanization.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-7",
+                  "no": "g",
+                  "text": "Need for lubricants.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-8",
+                  "no": "h",
+                  "text": "Rubber vulcanization.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-9",
+                  "no": "i",
+                  "text": "PVC applications.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q1-10",
+                  "no": "j",
+                  "text": "DSC principle.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q2-1",
+                  "no": "a",
+                  "text": "Sodium sulphate–water phase diagram.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q2-2",
+                  "no": "b",
+                  "text": "Carbon dioxide phase diagram.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q3-1",
+                  "no": "a",
+                  "text": "Homogeneous catalysis.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q3-2",
+                  "no": "b",
+                  "text": "Heterogeneous catalysis.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q4-1",
+                  "no": "a",
+                  "text": "EDTA method principle and hardness determination.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q4-2",
+                  "no": "b",
+                  "text": "Water alkalinity and its measurement.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q5-1",
+                  "no": "a",
+                  "text": "Ion-exchange demineralization.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q5-2",
+                  "no": "b",
+                  "text": "Saline water and reverse osmosis desalination.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q6-1",
+                  "no": "a",
+                  "text": "Dry corrosion types and contrast with wet corrosion.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q6-2",
+                  "no": "b",
+                  "text": "Factors influencing corrosion.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q7-1",
+                  "no": "a",
+                  "text": "Viscosity.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q7-2",
+                  "no": "b",
+                  "text": "Cloud and pour points.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q7-3",
+                  "no": "c",
+                  "text": "Aniline point.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q7-4",
+                  "no": "d",
+                  "text": "Iodine value.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q8-1",
+                  "no": "a",
+                  "text": "Silicones: preparation concept and uses.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q8-2",
+                  "no": "b",
+                  "text": "Teflon: preparation concept and uses.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q8-3",
+                  "no": "c",
+                  "text": "Bakelite: preparation concept and uses.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q8-4",
+                  "no": "d",
+                  "text": "PF resins: preparation concept and uses.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q9-1",
+                  "no": "a",
+                  "text": "Flame photometry.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q9-2",
+                  "no": "b",
+                  "text": "Laws of light absorption.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq99d00ca93a52e4cc2ceab89e3-visual-q9-3",
+                  "no": "c",
+                  "text": "Thermogravimetric analysis.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2016_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyqceaa1bf88fa1734f4d8162cf1",
@@ -929,19 +2970,286 @@
     },
     {
       "id": "pyq97eeb196c50648540deb8f64f",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2015,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2015_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-1",
+                  "no": "a",
+                  "text": "Phase-rule terms.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-2",
+                  "no": "b",
+                  "text": "Metastable state.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-3",
+                  "no": "c",
+                  "text": "Catalysis inhibitor and example.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-4",
+                  "no": "d",
+                  "text": "Natural water sources.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-5",
+                  "no": "e",
+                  "text": "Reverse osmosis.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-6",
+                  "no": "f",
+                  "text": "Electrochemical corrosion.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-7",
+                  "no": "g",
+                  "text": "Lubricant additives.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-8",
+                  "no": "h",
+                  "text": "Copolymerization.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-9",
+                  "no": "i",
+                  "text": "Teflon preparation concept.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q1-10",
+                  "no": "j",
+                  "text": "Lambert–Beer law.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q2-1",
+                  "no": "a",
+                  "text": "Ice–water–vapour phase diagram.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q2-2",
+                  "no": "b",
+                  "text": "Reduced phase rule applied to Pb–Ag system with diagram.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q3-1",
+                  "no": "a",
+                  "text": "Compare homogeneous and heterogeneous catalysis using examples.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q3-2",
+                  "no": "b",
+                  "text": "Catalyst poisons and promoters (5 marks each).",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q4-1",
+                  "no": "a",
+                  "text": "Water hardness and estimation by EDTA.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q4-2",
+                  "no": "b",
+                  "text": "Boiler corrosion and control.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q5-1",
+                  "no": "a",
+                  "text": "Zeolite water softening.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q5-2",
+                  "no": "b",
+                  "text": "Electrodialysis desalination.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "Define metal corrosion and discuss control methods.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q7-1",
+                  "no": "a",
+                  "text": "Define lubricants and explain lubrication mechanisms.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q7-2",
+                  "no": "b",
+                  "text": "Discuss two lubricant properties.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q8-1",
+                  "no": "a",
+                  "text": "Preparation concepts, properties and applications of Bakelite and PVC.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q8-2",
+                  "no": "b",
+                  "text": "Silicones and polymer composites.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq97eeb196c50648540deb8f64f-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q9-1",
+                  "no": "a",
+                  "text": "Thermogravimetric analysis applications.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q9-2",
+                  "no": "b",
+                  "text": "Flame photometry applications.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q9-3",
+                  "no": "c",
+                  "text": "UV spectroscopy applications.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq97eeb196c50648540deb8f64f-visual-q9-4",
+                  "no": "d",
+                  "text": "IR spectroscopy applications.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2015_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq8c52d7f4148fa4be124721113",
@@ -977,19 +3285,285 @@
     },
     {
       "id": "pyq0638a78add9768ca641a9590a",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2014,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2014_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-1",
+                  "no": "a",
+                  "text": "Eutectic point.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-2",
+                  "no": "b",
+                  "text": "Reduced phase rule.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-3",
+                  "no": "c",
+                  "text": "Enzymes.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-4",
+                  "no": "d",
+                  "text": "Desalination.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-5",
+                  "no": "e",
+                  "text": "Sources of water.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-6",
+                  "no": "f",
+                  "text": "Corrosion.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-7",
+                  "no": "g",
+                  "text": "Saponification number.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-8",
+                  "no": "h",
+                  "text": "Pilling–Bedworth rule.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-9",
+                  "no": "i",
+                  "text": "Degree of polymerization.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q1-10",
+                  "no": "j",
+                  "text": "Lambert law.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q2-1",
+                  "no": "a",
+                  "text": "Explain Zn–Mg phase diagram with labels.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q2-2",
+                  "no": "b",
+                  "text": "Cooling curves and triple point, with examples.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "Compare homogeneous and heterogeneous catalysis mechanisms with examples.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q4-1",
+                  "no": "a",
+                  "text": "Explain hardness and its EDTA determination.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q4-2",
+                  "no": "b",
+                  "text": "Boiler scale and prevention methods.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q5-1",
+                  "no": "a",
+                  "text": "Explain hard-water demineralization.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q5-2",
+                  "no": "b",
+                  "text": "Electrodialysis.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q5-3",
+                  "no": "c",
+                  "text": "Coagulation.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "Discuss corrosion factors and prevention.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q7-1",
+                  "no": "a",
+                  "text": "Purpose of lubricant additives with examples.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q7-2",
+                  "no": "b",
+                  "text": "Aniline point.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q7-3",
+                  "no": "c",
+                  "text": "Flash point and fire point.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q8-1",
+                  "no": "a",
+                  "text": "Polymer composites.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q8-2",
+                  "no": "b",
+                  "text": "PVC.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q8-3",
+                  "no": "c",
+                  "text": "Bakelite.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q8-4",
+                  "no": "d",
+                  "text": "Biodegradable polymers.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq0638a78add9768ca641a9590a-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q9-1",
+                  "no": "a",
+                  "text": "TGA principle and technique.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq0638a78add9768ca641a9590a-visual-q9-2",
+                  "no": "b",
+                  "text": "Applications of UV and IR spectroscopy.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2014_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq192a71d1943dd475d6a47c904",
@@ -1025,19 +3599,311 @@
     },
     {
       "id": "pyq5bec0a6c1889b0a154001747a",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2014,
       "session": "May",
-      "sem": "2",
+      "sem": 2,
       "code": "24005",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem2_May-2014_24005_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-1",
+                  "no": "a",
+                  "text": "Solid lubricant examples.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-2",
+                  "no": "b",
+                  "text": "Why Teflon resists chemicals.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-3",
+                  "no": "c",
+                  "text": "Autocatalysis.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-4",
+                  "no": "d",
+                  "text": "Thermal analysis principle.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-5",
+                  "no": "e",
+                  "text": "For a 2 cm solution transmitting 40% of incident light, ε=6000 dm³ mol⁻¹ cm⁻¹; determine concentration.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-6",
+                  "no": "f",
+                  "text": "Purpose of lubricant additives.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-7",
+                  "no": "g",
+                  "text": "Determine components, phases and degrees of freedom for solid C in equilibrium with CO, CO₂ and O₂ gases at 373 K.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-8",
+                  "no": "h",
+                  "text": "Scale versus sludge.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-9",
+                  "no": "i",
+                  "text": "Reverse osmosis.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q1-10",
+                  "no": "j",
+                  "text": "Condensation polymerization and example.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section A",
+          "questions": [
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q2-1",
+                  "no": "a",
+                  "text": "Phase rule and one-component phase diagram.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q2-2",
+                  "no": "b",
+                  "text": "Na₂SO₄–H₂O phase diagram.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q3-1",
+                  "no": "a",
+                  "text": "Enzymatic catalysis.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q3-2",
+                  "no": "b",
+                  "text": "Catalyst promoters and poisons.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section B",
+          "questions": [
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q4-1",
+                  "no": "a",
+                  "text": "Ion exchange, boiler corrosion and mixed-bed deionization.",
+                  "marks": 15
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q4-2",
+                  "no": "b",
+                  "text": "Water hardness determination method.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q5-1",
+                  "no": "a",
+                  "text": "Lime-soda water treatment.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q5-2",
+                  "no": "b",
+                  "text": "Water alkalinity and determination.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q5-3",
+                  "no": "c",
+                  "text": "Find temporary and total hardness: Ca(HCO₃)₂=16.2 mg/L; Mg(HCO₃)₂=7.3 mg/L; CaSO₄=13.6 mg/L; MgCl₂=9.5 mg/L.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section C",
+          "questions": [
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q6-1",
+                  "no": "a",
+                  "text": "Electroplating and two methods at a conceptual level.",
+                  "marks": 8
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q6-2",
+                  "no": "b",
+                  "text": "Cloud/pour point, grease consistency/drop point and biodegradable lubricants.",
+                  "marks": 12
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q7-1",
+                  "no": "a",
+                  "text": "Why lubricant additives are used; examples.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q7-2",
+                  "no": "b",
+                  "text": "Dry corrosion mechanism.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q7-3",
+                  "no": "c",
+                  "text": "Pitting and microbiological corrosion.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Section D",
+          "questions": [
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q8-1",
+                  "no": "a",
+                  "text": "Thermoplastics/thermosets; applications of Teflon, UF and SBR.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q8-2",
+                  "no": "b",
+                  "text": "Addition, condensation and coordination polymerization.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q8-3",
+                  "no": "c",
+                  "text": "Biodegradable polymers.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq5bec0a6c1889b0a154001747a-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q9-1",
+                  "no": "a",
+                  "text": "Lambert/Beer laws and spectroscopy principle.",
+                  "marks": 6
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q9-2",
+                  "no": "b",
+                  "text": "DTA principle, operation and comparison with DSC.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq5bec0a6c1889b0a154001747a-visual-q9-3",
+                  "no": "c",
+                  "text": "Advantages of spectroscopy over classical methods.",
+                  "marks": 2
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem2_May-2014_24005_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "one-per-section",
+      "mockReady": true,
+      "instructions": "Q1 compulsory; attempt five questions in total, selecting one from each of the four sections/units."
     },
     {
       "id": "pyq27197e91210fbbb708ac54d84",
@@ -1057,19 +3923,191 @@
     },
     {
       "id": "pyq848dee09591e4d58a3f50b976",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Engineering Chemistry",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2013,
       "session": "Dec",
-      "sem": "1",
+      "sem": 1,
       "code": "1985",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "scheme": "E",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/Chemistry_Sem1_Dec-2013_1985_SamX.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Questions",
+          "questions": [
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q1-1",
+                  "no": "a",
+                  "text": "Derive integrated Clausius–Clapeyron equation and discuss two uses.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q1-2",
+                  "no": "b",
+                  "text": "Calculate water's enthalpy of vaporization using T₁=373.6 K, T₂=372.6 K, P₁=1.018 atm, P₂=0.982 atm.",
+                  "marks": 4
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q1-3",
+                  "no": "c",
+                  "text": "Explain chemical potential.",
+                  "marks": 4
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q2-1",
+                  "no": "a",
+                  "text": "Explain congruent melting and the Zn–Mg system.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q2-2",
+                  "no": "b",
+                  "text": "Define phase-rule terms and derive Gibbs phase rule.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q3-1",
+                  "no": "a",
+                  "text": "Water alkalinity, Calgon conditioning and carbonate conditioning.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q3-2",
+                  "no": "b",
+                  "text": "Explain EDTA titration for hardness.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q4-1",
+                  "no": "a",
+                  "text": "Describe zeolite water softening.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q4-2",
+                  "no": "b",
+                  "text": "Reverse osmosis and ion-exchange treatment.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "Discuss galvanic corrosion, electrochemical theory, differential aeration and protective coatings.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q6-1",
+                  "no": "a",
+                  "text": "Hydrodynamic lubrication; when gas lubricants are preferred to oils.",
+                  "marks": 12
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q6-2",
+                  "no": "b",
+                  "text": "Define iodine and acid values and explain their significance.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q7-1",
+                  "no": "a",
+                  "text": "Silicones: properties and uses.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q7-2",
+                  "no": "b",
+                  "text": "Elastomers and SBR: preparation, properties and applications at a conceptual level.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq848dee09591e4d58a3f50b976-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q8-1",
+                  "no": "a",
+                  "text": "IR spectroscopy: principle, uses and fingerprint region.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq848dee09591e4d58a3f50b976-visual-q8-2",
+                  "no": "b",
+                  "text": "Differential scanning calorimetry: principle, working and uses.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewSource": "Manually read themed image: Chemistry_Sem1_Dec-2013_1985_SamX.png",
+      "reviewNote": "Study prompts reconstructed from the themed image. Original exam scan not independently checked in this review; consult the linked source for exact wording and figures.",
+      "choiceRule": "any-five",
+      "mockReady": true,
+      "instructions": "Attempt any five questions; each carries equal marks."
     },
     {
       "id": "pyq7eb46cd1c3304751639bf57dd",
