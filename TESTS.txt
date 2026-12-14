@@ -1,6 +1,1 @@
-Cleanup verification (static and data checks; browser E2E not claimed)
-- One full reader at pyqs/index.html; legacy routes are redirects.
-- library.json retained unchanged; MathJax and icon retained.
-- No tracked PDF existed on the inspected main branch.
-- Existing smart question progress keys retained; mapped legacy paper saves migrate once.
-- Optional original sources retained; no external Cloudinary assets or PDF links deleted.
+Static checks: inline scripts parse; visual-source-v1 library contains 45 source entries, 3 reviewed papers, 27 question groups, 42 source-only entries with no questions. Verified equal question marks and old OCR exclusion. Browser E2E and external image loading not verified.
