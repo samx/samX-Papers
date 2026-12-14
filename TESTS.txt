@@ -1,1 +1,1 @@
-Static syntax, source gating, question marks and recurrence checks passed. {"catalog":45,"reviewed":33,"questions":294,"repeatCandidates":39,"pending":12}
+Static syntax, question marks and reviewed-only recurrence checks passed. {"catalog":45,"reviewed":40,"questions":357,"repeatCandidates":48,"pending":5}

@@ -15,7 +15,8 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2025-12_Midnight_Frost.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "Saved image URL and original scan were inaccessible during review; no question text added."
     },
     {
       "id": "pyq5c4e1268187f8d7dab811ef8f",
@@ -493,23 +494,209 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2024-12_Midnight_Frost.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "Saved image URL and original scan were inaccessible during review; no question text added."
     },
     {
       "id": "pyq790807d80b7ebec389d7a5f82",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "English",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2024,
       "session": "Dec",
-      "sem": "?",
-      "code": "3014",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "HSMC-ENG-101-G (3014)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_English_Dec_2024_3014.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-1",
+                  "no": "a",
+                  "text": "Explain Vivekananda's idea of working as a master rather than a slave.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-2",
+                  "no": "b",
+                  "text": "Central idea of Bertrand Russell's essay on intellectual rubbish.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-3",
+                  "no": "c",
+                  "text": "Use loose and lose correctly in sentences.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-4",
+                  "no": "d",
+                  "text": "Form words using inter-, en-, un-, im-, anti-.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-5",
+                  "no": "e",
+                  "text": "Describe a scientific calculator.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q1-6",
+                  "no": "f",
+                  "text": "Define friction consonants.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q2-1",
+                  "no": "a",
+                  "text": "Construct sentences using S+V+infinitive, S+V+noun complement, NP+V+direct object, S+V+subject complement and S+V+noun.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q2-2",
+                  "no": "b",
+                  "text": "Correct the five sentences printed in Q2(b), covering tense, prepositions, agreement and gerunds.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q2-3",
+                  "no": "c",
+                  "text": "Complete Q2(c): preposition for airport arrival, compound sentence, article, correct verb and pronoun order.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Use each pair in distinct sentences: lately/late, serial/cereal, currant/current, lather/leather, dessert/desert.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q4-1",
+                  "no": "a",
+                  "text": "One-word substitutes: repair facility, dehydration, fear of water, person who eats human flesh, soldiers in training.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q4-2",
+                  "no": "b",
+                  "text": "Explain and use ad infinitum, alma mater, ex gratia, de facto, ex parte.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q5-1",
+                  "no": "a",
+                  "text": "Use get out of hand, in cats and dogs (as printed), cost an arm and a leg, gut feeling and fool's gold.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq790807d80b7ebec389d7a5f82-visual-q5-2",
+                  "no": "b",
+                  "text": "Convert the five source sentences in Q5(b) to passive voice.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Any two notes: friction consonants, nasal consonants, articulatory organs. OR draw and label the speech mechanism.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Define monophthongs, explain pure vowels, list them.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Discuss the central idea of Russell's essay on intellectual rubbish OR the daily routine of the Sisters of Charity.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq790807d80b7ebec389d7a5f82-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Discuss Vivekananda's The Secret of Work OR draft a letter to the Registrar about a withheld result.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected all original scan pages",
+      "reviewNote": "All four scan images inspected. Q2 total and Q4 heading are awkwardly printed; use source for exact sentence wording and allocation. Q5 number is not visible on the scan; inferred from sequence. Mock disabled.",
+      "mockReady": false
     },
     {
       "id": "pyq109f3ed46b979d6daa5c64518",
@@ -525,23 +712,209 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2024-05_Midnight_Frost.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "Saved image URL and original scan were inaccessible during review; no question text added."
     },
     {
       "id": "pyq2198934197af0bec1b7b7167e",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "English",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2023,
       "session": "Dec",
-      "sem": "?",
-      "code": "3014",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "HSMC-ENG-101-G (3014)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_English_Dec_2023_3014.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-1",
+                  "no": "a",
+                  "text": "True liberation in The Secret of Work.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-2",
+                  "no": "b",
+                  "text": "Speech mechanism.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-3",
+                  "no": "c",
+                  "text": "Distinguish wide and vide.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-4",
+                  "no": "d",
+                  "text": "Words with in-, ex-, pre-, mal-, uni-.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-5",
+                  "no": "e",
+                  "text": "Describe a Vernier caliper.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q1-6",
+                  "no": "f",
+                  "text": "Define monophthong.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q2-1",
+                  "no": "a",
+                  "text": "Make sentences: S+V+direct object, S+V+noun complement, NP+helping verb+adjective+noun, S+V+gerund, S+V+infinitive.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q2-2",
+                  "no": "b",
+                  "text": "Correct the five printed sentences in Q2(b), including agreement and redundant words.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q2-3",
+                  "no": "c",
+                  "text": "Complete the Q2(c) items: preference preposition, compound sentence, MLA article, neither/none, correct interrogative pronoun.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Distinguish momentary/momentous, elder/older, noted/noticed, literary/literal, loose/lose in sentences.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q4-1",
+                  "no": "a",
+                  "text": "One-word substitutes: bird enclosure, fear of books, government by officials, study of human beings, soldiers on foot.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q4-2",
+                  "no": "b",
+                  "text": "Explain and use alumni, ad infinitum, en route, de jure, ex officio.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q5-1",
+                  "no": "a",
+                  "text": "Use dark horse, break the ice, run into, turn down, watch out.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq2198934197af0bec1b7b7167e-visual-q5-2",
+                  "no": "b",
+                  "text": "Convert five source sentences to passive voice.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Any two short notes: phonemes, friction consonants, semivowels. OR label the speech mechanism.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Define and list affricates, bilabials and labiodentals.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Main idea of Khushwant Singh's Mother Teresa OR paragraph on digital economy.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq2198934197af0bec1b7b7167e-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Discuss Vivekananda's ideas of work OR application seeking permission for a tech fest.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected all original scan pages",
+      "reviewNote": "Reconstructed study prompts; consult the source image for the exact grammar sentences and wording, including OR alternatives. Mock disabled because some prompts refer to the original.",
+      "mockReady": false
     },
     {
       "id": "pyq2feffe1595005a7e370a41b46",
@@ -739,23 +1112,209 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2022-02_Midnight_Frost.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "Saved image URL and original scan were inaccessible during review; no question text added."
     },
     {
       "id": "pyq0a482719e79f6330f1193899c",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "English",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2022,
       "session": "Feb",
-      "sem": "?",
-      "code": "3014",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "HSMC-ENG-101-G (3014)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_English_Feb_2022_3014.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-1",
+                  "no": "a",
+                  "text": "True liberation in The Secret of Work.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-2",
+                  "no": "b",
+                  "text": "Speech mechanism.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-3",
+                  "no": "c",
+                  "text": "Distinguish wide and vide.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-4",
+                  "no": "d",
+                  "text": "Words with in-, ex-, pre-, mal-, uni-.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-5",
+                  "no": "e",
+                  "text": "Describe a spring balance.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q1-6",
+                  "no": "f",
+                  "text": "Monophthongs.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q2-1",
+                  "no": "a",
+                  "text": "Construct sentences: S+V+indirect object+direct object, S+V+noun complement, NP+helping verb+adjective+noun, S+V+subject complement, S+V+infinitive.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q2-2",
+                  "no": "b",
+                  "text": "Correct five printed Q2(b) sentences.",
+                  "marks": null
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q2-3",
+                  "no": "c",
+                  "text": "Complete Q2(c) grammar items: preference preposition, compound sentence, article (MLA), neither/none, correct interrogative pronoun.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Use momentary/momentous, elder/older, flour/floor, literary/literal, loose/lose in sentences.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q4-1",
+                  "no": "a",
+                  "text": "One-word substitutes: bird enclosure, fear of books, rule by officials, study of humans, soldiers on foot.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q4-2",
+                  "no": "b",
+                  "text": "Explain and use alumni, bon voyage, en route, de jure, ex officio.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q5-1",
+                  "no": "a",
+                  "text": "Use dark horse, break the ice, run into, turn down, watch out.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyq0a482719e79f6330f1193899c-visual-q5-2",
+                  "no": "b",
+                  "text": "Change the five printed sentences in Q5(b) into passive voice.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Any two: phonemes, friction consonants, semivowels. OR draw and label speech mechanism.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Define and list affricates, bilabials, labiodentals.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Main idea of Khushwant Singh's Mother Teresa OR a digital-economy paragraph.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq0a482719e79f6330f1193899c-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Vivekananda's idea of work OR application for an educational trip with logistics OR impressions of Russell's views on intellectual rubbish.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected all original scan pages",
+      "reviewNote": "Reconstructed study prompts; consult the source image for the exact grammar sentences and wording, including OR alternatives. Mock disabled because some prompts refer to the original.",
+      "mockReady": false
     },
     {
       "id": "pyq01b8cd7c031b5f18e2f416911",
@@ -771,23 +1330,207 @@
       "marks": null,
       "duration": null,
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_BEEE_2021-04_Midnight_Frost.png",
-      "sections": []
+      "sections": [],
+      "reviewNote": "Saved image URL and original scan were inaccessible during review; no question text added."
     },
     {
       "id": "pyq4db004d03c42fc6e0d0796bdc",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "English",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2019,
       "session": "Dec",
-      "sem": "?",
-      "code": "3014",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "HSMC-ENG-101-G (3014)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_English_Dec_2019_3014.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-1",
+                  "no": "a",
+                  "text": "Use in memoriam and via in sentences.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-2",
+                  "no": "b",
+                  "text": "One-word substitutes: study of the human mind; a word no longer used.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-3",
+                  "no": "c",
+                  "text": "Monophthongs with examples.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-4",
+                  "no": "d",
+                  "text": "Justify the title of Russell's essay An Outline of Intellectual Rubbish.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-5",
+                  "no": "e",
+                  "text": "Correct the two printed sentences in Q1(e).",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q1-6",
+                  "no": "f",
+                  "text": "Phonetic transcription of book, paper and thief.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Remaining questions",
+          "questions": [
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q2-1",
+                  "no": "a",
+                  "text": "Correct the five printed agreement-error sentences in Q2(a).",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q2-2",
+                  "no": "b",
+                  "text": "Create sentences for S+V, S+V+C, S+V+O, S+V+O+C, S+V+O+O.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Explain any five verb patterns, with two examples each.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q4-1",
+                  "no": "a",
+                  "text": "Use alma mater, viva voce, alumni, in camera, bona fide in sentences.",
+                  "marks": 10
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q4-2",
+                  "no": "b",
+                  "text": "Change voice of the five source sentences in Q4(b).",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q5-1",
+                  "no": "a",
+                  "text": "One-word substitutes: present everywhere, patriot, indifferent to pleasure/pain, rule by a monarch, speech to oneself.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q5-2",
+                  "no": "b",
+                  "text": "Use an axe to grind, by hook or crook, icing on the cake, eye for eye, crocodile tears.",
+                  "marks": 10
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Phonetic transcription: father, pull, village, dish, eye, machine, door, hand, glass, furniture, mountain, pencil, thin, flower, number.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q7-1",
+                  "no": "a",
+                  "text": "Phoneme.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q7-2",
+                  "no": "b",
+                  "text": "Syllable.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q7-3",
+                  "no": "c",
+                  "text": "Vowel sounds.",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Discuss Swami Vivekananda's The Secret of Work.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyq4db004d03c42fc6e0d0796bdc-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Write to the Vice-Chancellor proposing cultural and sports clubs for B.Tech students.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "q1-any-four",
+      "instructions": "Attempt Q1 and any four other questions.",
+      "reviewSource": "Manually inspected all original scan pages",
+      "reviewNote": "Reconstructed study prompts; consult the source image for the exact grammar sentences and wording, including OR alternatives. Mock disabled because some prompts refer to the original.",
+      "mockReady": false
     },
     {
       "id": "pyqd7ae46f3888fb9bd49521f74d",
@@ -2235,52 +2978,730 @@
     },
     {
       "id": "pyqbdc82f7208502a4474c5d5cbc",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "English",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "?",
-      "code": "3014",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "HSMC-ENG-101-G (3014)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_English_Dec_2018_3014.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-1",
+                  "no": "a",
+                  "text": "True liberation in The Secret of Work.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-2",
+                  "no": "b",
+                  "text": "Meaning of intellectual rubbish.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-3",
+                  "no": "c",
+                  "text": "Distinguish pain and pane.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-4",
+                  "no": "d",
+                  "text": "Make words with im-, en-, un-, im-, ultra- (im repeated as printed).",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-5",
+                  "no": "e",
+                  "text": "Describe spring balance.",
+                  "marks": 2.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q1-6",
+                  "no": "f",
+                  "text": "Lateral consonant.",
+                  "marks": 2.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q2-1",
+                  "no": "a",
+                  "text": "Make sentences for S+V+gerund, S+V+direct object, NP+helping verb+adjective+noun, S+V+subject complement, infinitive+V+noun.",
+                  "marks": 5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q2-2",
+                  "no": "b",
+                  "text": "Correct five printed sentences in Q2(b).",
+                  "marks": 5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q2-3",
+                  "no": "c",
+                  "text": "Complete preposition, compound sentence, article, verb form and pronoun order in Q2(c).",
+                  "marks": 5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "Use each/every, eldest/oldest, one/either, later/latter, a little/the little distinctly.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q4-1",
+                  "no": "a",
+                  "text": "One-word substitutes: accomplice, absence of government, fear of water, book lover, soldiers on horses.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q4-2",
+                  "no": "b",
+                  "text": "Explain and use ad hoc, alma mater, bona fide, de facto, ex gratia.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q5-1",
+                  "no": "a",
+                  "text": "Use dark horse, break the ice, run into, turn down, watch out.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q5-2",
+                  "no": "b",
+                  "text": "Convert five printed sentences to passive voice.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "Any two notes: pure vowels, nasal consonants, IPA symbols. OR draw and label speech mechanism.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "Define diphthongs; explain gliding vowels and list them.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "Central theme of Russell's essay OR paragraph on a Sister of Charity's typical day and the four vows.",
+              "subs": [],
+              "or": false
+            },
+            {
+              "id": "pyqbdc82f7208502a4474c5d5cbc-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "Vivekananda's ideas about work OR application for an educational trip and arrangements.",
+              "subs": [],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected all original scan pages",
+      "reviewNote": "Reconstructed study prompts; consult the source image for the exact grammar sentences and wording, including OR alternatives. Mock disabled because some prompts refer to the original.",
+      "mockReady": false
     },
     {
       "id": "pyqf1ed01febb55a850580c26be0",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
-      "code": "24002",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "MATH-101-F (24002)",
+      "scheme": "F",
+      "marks": 100,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_24002_Dec-2018_Snowy-Village.png",
-      "sections": []
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q1",
+              "no": "1",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-1",
+                  "no": "a",
+                  "text": "Convergence of Σ cot⁻¹(n²).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-2",
+                  "no": "b",
+                  "text": "Rank of [[1,2,3],[1,4,2],[2,6,5]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-3",
+                  "no": "c",
+                  "text": "Prove orthogonality of (1/3)[[1,2,2],[2,1,−2],[2,−2,1]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-4",
+                  "no": "d",
+                  "text": "Find x partial derivative of tan⁻¹[(x²+y²)/(x−y)].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-5",
+                  "no": "e",
+                  "text": "For u=sin⁻¹(x−y), x=3t,y=4t³, find du/dt.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-6",
+                  "no": "f",
+                  "text": "Curvature radius for √x+√y=√a at (a/4,a/4).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q1-7",
+                  "no": "g",
+                  "text": "Evaluate ∫₀∞ x³e^(−x³) dx.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q2",
+              "no": "2",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q2-1",
+                  "no": "a",
+                  "text": "Convergence of x/(2√3)+x²/(3√4)+x³/(4√5)+…",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q2-2",
+                  "no": "b",
+                  "text": "Convergence of x+2²x²/2!+3³x³/3!+4⁴x⁴/4!+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q3",
+              "no": "3",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q3-1",
+                  "no": "a",
+                  "text": "Convergence of Σ (x+2)ⁿ/(3ⁿn).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q3-2",
+                  "no": "b",
+                  "text": "Convergence of x−x²/2+x³/3−x⁴/4+…",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q4",
+              "no": "4",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q4-1",
+                  "no": "a",
+                  "text": "Inverse via elementary transformations of [[1,1,3],[1,3,−3],[−2,−4,−4]].",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q4-2",
+                  "no": "b",
+                  "text": "Classify solutions of x+2y+3z=6, x+3y+5z=9, 2x+5y+az=6; source mentions a and b but b does not occur. Verify original.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q5",
+              "no": "5",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q5-1",
+                  "no": "a",
+                  "text": "Linear dependence of (2,−1,4),(0,1,2),(6,−1,16), find relation.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q5-2",
+                  "no": "b",
+                  "text": "Eigenvalues/vectors of [[3,−3,4],[2,−3,4],[0,−1,1]].",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q6",
+              "no": "6",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q6-1",
+                  "no": "a",
+                  "text": "Asymptotes of 3x³+2x²y−7xy²+2y³−14xy+7y²+4x+5y=0.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q6-2",
+                  "no": "b",
+                  "text": "Taylor series approximation of sin 46° to four decimals.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q7",
+              "no": "7",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q7-1",
+                  "no": "a",
+                  "text": "Find n for V=rⁿ(3cos²θ−1) satisfying the spherical derivative equation in Q7(a).",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q7-2",
+                  "no": "b",
+                  "text": "For x=eʳ cosθ,y=eʳ sinθ prove uₓₓ+uᵧᵧ=e^(−2r)(uᵣᵣ+uθθ).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q8",
+              "no": "8",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q8-1",
+                  "no": "a",
+                  "text": "Change integration order for ∫₀¹∫ₓ²^(2−x) xy dy dx.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q8-2",
+                  "no": "b",
+                  "text": "Use triple integration for volume of sphere radius a.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "pyqf1ed01febb55a850580c26be0-visual-q9",
+              "no": "9",
+              "marks": 20,
+              "text": "",
+              "subs": [
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q9-1",
+                  "no": "a",
+                  "text": "Surface of revolution of x²+4y²=16 about major axis.",
+                  "marks": null
+                },
+                {
+                  "id": "pyqf1ed01febb55a850580c26be0-visual-q9-2",
+                  "no": "b",
+                  "text": "Evaluate ∫₀∞ e^(−x²)x^(2n−1) dx and ∫₀^(π/2) sin³x cos^(5/2)x dx.",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected saved Midnight Frost image",
+      "reviewNote": "Themed image checked. Individual marks not printed; 20 per main question inferred from 100 maximum and five attempted. Q4(b) missing b and Q7(a) source-dependent notation flagged. Mock disabled.",
+      "mockReady": false
     },
     {
       "id": "image-paper-22",
-      "status": "source-pending",
+      "status": "visual-reviewed",
       "subject": "Mathematics-I",
       "course": "B.Tech",
       "uni": "mdu",
       "year": 2018,
       "session": "Dec",
-      "sem": "1",
-      "code": "3007",
-      "scheme": "unknown",
-      "marks": null,
-      "duration": null,
+      "sem": 1,
+      "code": "BSC-MATH-101-G (3007)",
+      "scheme": "G",
+      "marks": 75,
+      "duration": "3 hours",
       "source": "https://res.cloudinary.com/yvk4pito/image/upload/SamX_Mathematics-I_3007_Dec-2018_Snowy-Village.png",
-      "sections": [],
-      "reviewNote": "The themed image was inspected but Q1(b)/(c) limit notation is ambiguous. Keep source-only until the original scan is checked."
+      "sections": [
+        {
+          "title": "Compulsory / unlabelled",
+          "questions": [
+            {
+              "id": "image-paper-22-visual-q1",
+              "no": "1",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q1-1",
+                  "no": "a",
+                  "text": "Rank of [[2,5,6],[1,2,3],[3,7,9]].",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-22-visual-q1-2",
+                  "no": "b",
+                  "text": "Evaluate limit of 2x²y/(x²+y²+1); x→1 printed and y-limit unclear. Check source.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-22-visual-q1-3",
+                  "no": "c",
+                  "text": "Find partial derivative of the inverse-sine expression in Q1(c); superscript/limit ambiguous, refer to image.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-22-visual-q1-4",
+                  "no": "d",
+                  "text": "State Lagrange mean value theorem.",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-22-visual-q1-5",
+                  "no": "e",
+                  "text": "Compute B(5/2,3/2).",
+                  "marks": null
+                },
+                {
+                  "id": "image-paper-22-visual-q1-6",
+                  "no": "f",
+                  "text": "Evaluate curl of e^(xyz)(i+j+k).",
+                  "marks": null
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit I",
+          "questions": [
+            {
+              "id": "image-paper-22-visual-q2",
+              "no": "2",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q2-1",
+                  "no": "a",
+                  "text": "Evaluate limits (xˣ−x)/(x−1−log x) as x→1 and (tan x)^(cos x) as x→π/2 from below.",
+                  "marks": 8
+                },
+                {
+                  "id": "image-paper-22-visual-q2-2",
+                  "no": "b",
+                  "text": "Prove evolute of x=a(θ−sinθ), y=a(1−cosθ) is an equal cycloid.",
+                  "marks": 7
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-22-visual-q3",
+              "no": "3",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q3-1",
+                  "no": "a",
+                  "text": "Volume of ellipse x²/a²+y²/b²=1 revolved about y-axis.",
+                  "marks": 7
+                },
+                {
+                  "id": "image-paper-22-visual-q3-2",
+                  "no": "b",
+                  "text": "Prove the two Beta integral identities shown in Q3(b); check exact integrand of second identity against source.",
+                  "marks": 8
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit II",
+          "questions": [
+            {
+              "id": "image-paper-22-visual-q4",
+              "no": "4",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q4-1",
+                  "no": "a",
+                  "text": "Convergence of 1+x/2+x²/5+x³/10+…+xⁿ/(n²+1)+…",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q4-2",
+                  "no": "b",
+                  "text": "Convergence of Σ[4·7·…·(3n+1)xⁿ/n!].",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-22-visual-q5",
+              "no": "5",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q5-1",
+                  "no": "a",
+                  "text": "Convergence of alternating 1/(1·2)−1/(3·4)+1/(5·6)−…",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q5-2",
+                  "no": "b",
+                  "text": "Fourier series of x² on [−π,π].",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit III",
+          "questions": [
+            {
+              "id": "image-paper-22-visual-q6",
+              "no": "6",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q6-1",
+                  "no": "a",
+                  "text": "For v=(x²+y²+z²)^(−1/2), prove vₓₓ+vᵧᵧ+vzz=0.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q6-2",
+                  "no": "b",
+                  "text": "For z=f(x,y), x=eᵘ+e^(−ᵛ), y=eᵘ−eᵛ as printed, verify target derivative relation using original notation; image may contain a typo.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-22-visual-q7",
+              "no": "7",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q7-1",
+                  "no": "a",
+                  "text": "Maximum/minimum distances from (3,4,12) to unit sphere.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q7-2",
+                  "no": "b",
+                  "text": "Directional derivative of f=xy²+yz² at (2,−1,1) along i+2j+2k.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        },
+        {
+          "title": "Unit IV",
+          "questions": [
+            {
+              "id": "image-paper-22-visual-q8",
+              "no": "8",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q8-1",
+                  "no": "a",
+                  "text": "Inverse of [[2,1,−1],[0,2,1],[5,2,−3]] via elementary transformations.",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q8-2",
+                  "no": "b",
+                  "text": "Consistency and unique solution conditions for x+ay+z=3, x+2y+2z=b, x+5y+3z=9.",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            },
+            {
+              "id": "image-paper-22-visual-q9",
+              "no": "9",
+              "marks": 15,
+              "text": "",
+              "subs": [
+                {
+                  "id": "image-paper-22-visual-q9-1",
+                  "no": "a",
+                  "text": "Eigenvalues/eigenvectors of [[−2,2,−3],[2,1,−6],[−1,−2,0]].",
+                  "marks": 7.5
+                },
+                {
+                  "id": "image-paper-22-visual-q9-2",
+                  "no": "b",
+                  "text": "Verify Cayley–Hamilton and find inverse of [[1,1,3],[1,3,−3],[−2,−4,−4]].",
+                  "marks": 7.5
+                }
+              ],
+              "or": false
+            }
+          ]
+        }
+      ],
+      "reviewNote": "Themed image inspected. Q1(b/c), Q3(b), Q6(b) contain unclear or potentially erroneous notation; these are reference-only prompts, not fully specified numerical exercises. Mock disabled.",
+      "choiceRule": "one-per-section",
+      "instructions": "Attempt Q1 and one question from each of four units.",
+      "reviewSource": "Manually inspected saved Midnight Frost image",
+      "mockReady": false
     },
     {
       "id": "pyqad5ef75e8b3d7b5cc6e72aba5",
