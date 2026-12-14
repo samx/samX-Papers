@@ -3,7 +3,7 @@
   "short_name": "SamX Papers",
   "start_url": "./#papers",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "background_color": "#f7f3fd",
   "theme_color": "#eee7fa",
   "icons": [
@@ -13,5 +13,9 @@
       "type": "image/svg+xml",
       "purpose": "any"
     }
+  ],
+  "display_override": [
+    "fullscreen",
+    "standalone"
   ]
 }
